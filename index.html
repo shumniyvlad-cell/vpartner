@@ -4,647 +4,524 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Арминэ Григорян. Адвокат, Московская коллегия адвокатов «Ваш Партнёр»</title>
-<meta name="description" content="Арминэ Григорян, адвокат, медиатор, кандидат юридических наук. Правовая защита бизнеса, собственников и частных лиц. Суды всех инстанций, включая Верховный Суд РФ. Москва и Ростов-на-Дону.">
+<meta name="description" content="Арминэ Григорян, адвокат, медиатор, кандидат юридических наук. Защита бизнеса, собственников и частных лиц. Суды всех инстанций, включая Верховный Суд РФ. Москва и Ростов-на-Дону.">
 <meta name="robots" content="noindex, nofollow">
-<meta name="theme-color" content="#0B1322">
+<meta name="theme-color" content="#E9E6E0">
 <meta property="og:title" content="Арминэ Григорян. Адвокат">
-<meta property="og:description" content="Московская коллегия адвокатов «Ваш Партнёр». Защита бизнеса, собственников и частных лиц.">
-<meta property="og:image" content="img/portrait-800.webp">
+<meta property="og:image" content="img/bw-portrait-700.webp">
 <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
-<link rel="preload" href="fonts/brygada-normal-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="img/portrait-800.webp" as="image" media="(max-width: 900px)">
-<link rel="preload" href="img/portrait-1400.webp" as="image" media="(min-width: 901px)">
-<link rel="stylesheet" href="fonts/fonts.css">
+<link rel="preload" href="fonts2/nsd-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="img/cut-1200.webp" as="image" media="(min-width: 761px)">
+<link rel="preload" href="img/cut-720.webp" as="image" media="(max-width: 760px)">
+<link rel="stylesheet" href="fonts2/fonts.css">
 <style>
 :root{
-  --ink:#0B1322; --navy:#16223A; --navy-2:#1D2B47;
-  --text-d:#ECE7DD; --mute-d:#A9B1C1; --line-d:rgba(236,231,221,.14);
-  --ivory:#F4F0E8; --stone:#E7E1D5; --text-l:#141C2E; --mute-l:#535D74; --line-l:rgba(20,28,46,.14);
-  --brass:#C9A468; --brass-d:#7A5A26; --brass-hi:#E9D2A4;
-  --serif:'Brygada 1918', 'Times New Roman', serif;
+  --bone:#E9E6E0; --paper:#F3F1EC; --ink:#0F0F0F;
+  --mute:#5E5A54; --line:rgba(15,15,15,.16);
+  --text-d:#ECE9E3; --mute-d:#9C978F; --line-d:rgba(236,233,227,.16);
+  --disp:'NSD', 'Arial Narrow', sans-serif;
   --sans:-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
-  --r:14px; --pad:clamp(20px, 5vw, 72px); --max:1320px;
-  --ease:cubic-bezier(.2,.7,.1,1);
+  --pad:clamp(18px, 3.4vw, 56px);
+  --ease:cubic-bezier(.16,.84,.2,1);
 }
 *{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%; scroll-padding-top:84px}
-html.motion{scroll-behavior:smooth}
-body{margin:0; background:var(--ink); color:var(--text-d); font:400 17px/1.6 var(--sans); -webkit-font-smoothing:antialiased; text-rendering:optimizeLegibility; overflow-x:hidden}
-img{display:block; max-width:100%; height:auto}
+html{-webkit-text-size-adjust:100%}
+body{margin:0; background:var(--bone); color:var(--ink); font:400 17px/1.6 var(--sans); -webkit-font-smoothing:antialiased; overflow-x:clip}
+img, video{display:block; max-width:100%}
 a{color:inherit}
 button{font:inherit; color:inherit}
-h1,h2,h3{font-family:var(--serif); font-weight:500; margin:0; text-wrap:balance; letter-spacing:-.015em}
-p{margin:0; text-wrap:pretty}
+h1,h2,h3,p{margin:0}
+p{text-wrap:pretty}
 .nw{white-space:nowrap}
-.wrap{max-width:var(--max); margin:0 auto; padding:0 var(--pad)}
 .sr{position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap}
-:focus-visible{outline:2px solid var(--brass); outline-offset:3px; border-radius:6px}
-.skip{position:absolute; left:12px; top:-60px; z-index:100; background:var(--brass); color:var(--ink); padding:10px 16px; border-radius:10px; text-decoration:none; font-weight:600}
+.d{font-family:var(--disp); font-stretch:62.5%; font-weight:900; line-height:.84; letter-spacing:-.005em; text-transform:uppercase}
+:focus-visible{outline:2px solid currentColor; outline-offset:4px; border-radius:4px}
+.skip{position:absolute; left:12px; top:-60px; z-index:200; background:var(--ink); color:var(--bone); padding:10px 16px; text-decoration:none}
 .skip:focus{top:12px}
+.label{font-family:var(--disp); font-stretch:87.5%; font-weight:600; font-size:16px; letter-spacing:.01em; display:flex; gap:12px; align-items:baseline}
+.label i{font-style:normal; color:var(--mute)}
+.dark .label i{color:var(--mute-d)}
 
 /* ---------- кнопки ---------- */
-.btn{display:inline-flex; align-items:center; justify-content:center; gap:10px; min-height:52px; padding:0 26px; border-radius:999px; border:0; cursor:pointer; text-decoration:none; font-weight:600; font-size:16px; letter-spacing:.005em; transition:transform .25s var(--ease), background-color .25s, color .25s, box-shadow .25s; touch-action:manipulation}
-.btn-brass{background:var(--brass); color:#14100A}
-.btn-brass:hover{background:var(--brass-hi)}
-.btn-ghost{background:transparent; color:var(--text-d); box-shadow:inset 0 0 0 1px rgba(236,231,221,.32)}
-.btn-ghost:hover{box-shadow:inset 0 0 0 1px var(--brass); color:#fff}
-.btn-dark{background:var(--navy); color:var(--text-d)}
-.btn-dark:hover{background:var(--ink)}
+.btn{white-space:nowrap; display:inline-flex; align-items:center; justify-content:center; gap:12px; min-height:54px; padding:0 28px; border-radius:999px; border:0; cursor:pointer; text-decoration:none; font-family:var(--disp); font-stretch:87.5%; font-weight:700; font-size:17px; letter-spacing:.01em; transition:transform .3s var(--ease), background-color .3s, color .3s, box-shadow .3s; touch-action:manipulation}
+.btn svg{width:18px; height:18px; flex:none; transition:transform .3s var(--ease)}
+.btn:hover svg{transform:translateX(4px)}
 .btn:active{transform:scale(.97)}
-.btn svg{width:18px; height:18px; flex:none}
+.btn-ink{background:var(--ink); color:var(--bone)}
+.btn-ink:hover{background:#2a2a28}
+.btn-bone{background:var(--bone); color:var(--ink)}
+.btn-bone:hover{background:#fff}
+.btn-line{background:transparent; box-shadow:inset 0 0 0 1.5px currentColor}
+.dark .btn-line:hover, .dock .btn-line:hover{background:var(--text-d); color:var(--ink); box-shadow:none}
+.light .btn-line:hover, .form .btn-line:hover{background:var(--ink); color:var(--bone); box-shadow:none}
 
-/* ---------- шапка ---------- */
-.top{position:fixed; inset:0 0 auto 0; z-index:50; transition:background-color .35s, box-shadow .35s}
-.top.scrolled{background:rgba(11,19,34,.9); -webkit-backdrop-filter:blur(18px) saturate(140%); backdrop-filter:blur(18px) saturate(140%); box-shadow:0 1px 0 var(--line-d)}
-.top .wrap{display:flex; align-items:center; gap:28px; height:76px}
-.logo{display:block; width:212px; flex:none}
-.logo img{width:100%}
-.nav{display:flex; gap:28px; margin-left:auto}
-.nav a{text-decoration:none; color:var(--mute-d); font-size:15px; transition:color .2s}
-.nav a:hover{color:var(--text-d)}
-.top .tel{text-decoration:none; font-weight:600; font-size:15px; color:var(--text-d)}
-.top .btn{min-height:44px; padding:0 20px; font-size:15px}
-.burger{display:none; width:44px; height:44px; border-radius:50%; border:0; background:transparent; box-shadow:inset 0 0 0 1px rgba(236,231,221,.28); cursor:pointer; align-items:center; justify-content:center}
-.burger svg{width:20px; height:20px}
+/* ---------- шапка: инверсия поверх любого фона ---------- */
+.top{position:fixed; inset:0 0 auto 0; z-index:60; color:#fff; mix-blend-mode:difference; pointer-events:none}
+.top .row{display:flex; align-items:center; gap:32px; height:78px; padding:0 var(--pad)}
+.top a, .top button{pointer-events:auto}
+.logo{display:block; width:178px}
+.logo img{width:100%; height:auto}
+.top nav{display:flex; gap:30px; margin-left:auto}
+.top nav a, .top .tel, .top .cta{font-family:var(--disp); font-stretch:87.5%; font-weight:600; font-size:17px; text-decoration:none; letter-spacing:.01em}
+.top nav a{opacity:.72; transition:opacity .2s}
+.top nav a:hover{opacity:1}
+.top .cta{border-bottom:1.5px solid currentColor; padding-bottom:2px}
+.burger{display:none; margin-left:auto; width:48px; height:48px; border:0; background:none; cursor:pointer; align-items:center; justify-content:flex-end; padding:0}
+.burger svg{width:28px; height:28px}
 
 /* ---------- первый экран ---------- */
-.hero{position:relative; min-height:100svh; padding:128px 0 0; overflow:hidden; isolation:isolate}
-.hero::before{content:""; position:absolute; inset:0; z-index:-2; background:radial-gradient(120% 80% at 75% 20%, #1B2944 0%, var(--ink) 60%)}
-.glow{position:absolute; z-index:-1; width:62vw; height:62vw; max-width:900px; max-height:900px; right:-8vw; top:-12vw; border-radius:50%; background:radial-gradient(closest-side, rgba(201,164,104,.20), rgba(201,164,104,0) 70%); pointer-events:none}
-.motion .glow{animation:drift 18s ease-in-out infinite alternate}
-@keyframes drift{to{transform:translate3d(-6vw, 8vw, 0) scale(1.08)}}
-.hero-grid{display:grid; grid-template-columns:minmax(0,1.3fr) minmax(0,.8fr); gap:clamp(32px,5vw,80px); align-items:end}
-.hero-copy{padding-bottom:clamp(40px,7vh,88px)}
-.kicker{display:flex; align-items:center; gap:14px; color:var(--brass); font-size:15px; margin-bottom:28px}
-.kicker::before{content:""; width:40px; height:1px; background:currentColor}
-.hero h1{font-size:clamp(42px, 5.2vw, 84px); line-height:1.02; letter-spacing:-.025em}
-.hero h1 .l{display:block; overflow:hidden; padding-bottom:.06em}
-.hero h1 .l > span{display:block}
-.hero h1 em{font-style:italic; color:var(--brass)}
-.motion .hero h1 .l > span{transform:translateY(105%); animation:rise 1.1s var(--ease) forwards}
-.motion .hero h1 .l:nth-child(2) > span{animation-delay:.12s}
-.motion .hero h1 .l:nth-child(3) > span{animation-delay:.24s}
-@keyframes rise{to{transform:none}}
-.lead{margin-top:30px; max-width:560px; font-size:clamp(17px,1.35vw,19px); color:var(--mute-d)}
-.lead strong{color:var(--text-d); font-weight:600}
-.hero-cta{display:flex; flex-wrap:wrap; gap:12px; margin-top:38px}
-.motion .hero .fade{opacity:0; animation:fade 1s .5s var(--ease) forwards}
-@keyframes fade{from{opacity:0; transform:translateY(14px)} to{opacity:1; transform:none}}
+.hero{position:relative; height:100svh; min-height:720px; max-height:1100px; overflow:hidden; background:var(--bone); isolation:isolate}
+.hero .shade{position:absolute; inset:0; z-index:-1; background:radial-gradient(60% 70% at 52% 46%, #F6F4EF 0%, var(--bone) 70%)}
+.mast-wrap{position:absolute; left:var(--pad); right:var(--pad); bottom:3.2vh; z-index:1; will-change:transform}
+.first{font-size:clamp(54px, 8.2vw, 150px); display:block; margin-bottom:.04em}
+.mast{display:inline-block; white-space:nowrap; font-size:23vw}
+.ln{display:inline-block; overflow:hidden; vertical-align:top; padding-top:.06em; margin-top:-.06em}
+.ln > span{display:inline-block}
+.motion .ln > span{transform:translateY(104%); animation:up 1.25s var(--ease) forwards; animation-delay:calc(var(--i, 0) * 50ms + 150ms)}
+@keyframes up{to{transform:none}}
+.who{position:absolute; left:50%; bottom:0; z-index:2; height:93%; transform:translateX(-46%); pointer-events:none; will-change:transform}
+.who img{height:100%; width:auto; max-width:none; -webkit-mask-image:radial-gradient(ellipse 70% 74% at 50% 36%, #000 66%, transparent 100%), linear-gradient(270deg, transparent 0, #000 14%); -webkit-mask-composite:source-in; mask-image:radial-gradient(ellipse 70% 74% at 50% 36%, #000 66%, transparent 100%), linear-gradient(270deg, transparent 0, #000 14%); mask-composite:intersect}
+.motion .who img{opacity:0; animation:who 1.6s .45s var(--ease) forwards}
+@keyframes who{from{opacity:0; transform:translateY(48px)} to{opacity:1; transform:none}}
+.hero-l{position:absolute; left:var(--pad); top:124px; z-index:3; max-width:330px}
+.hero-l h1{font-family:var(--disp); font-stretch:75%; font-weight:800; font-size:clamp(26px, 2.3vw, 36px); line-height:1.02; letter-spacing:-.005em}
+.hero-l p{margin-top:16px; font-size:15.5px; line-height:1.5; color:var(--mute)}
+#mcta{display:none}
+.hero-r{position:absolute; right:var(--pad); top:124px; z-index:3; max-width:300px; text-align:right; display:flex; flex-direction:column; align-items:flex-end; gap:20px}
+.hero-r p{font-size:15.5px; line-height:1.5; color:var(--mute)}
+.motion .hero-l, .motion .hero-r{opacity:0; animation:fade 1s 1s var(--ease) forwards}
+@keyframes fade{from{opacity:0; transform:translateY(12px)} to{opacity:1; transform:none}}
 
-.portrait{position:relative; align-self:end; perspective:1200px}
-.portrait-card{position:relative; border-radius:22px 22px 0 0; overflow:hidden; transform-style:preserve-3d; transition:transform .6s var(--ease); background:#151b26}
-.portrait-card img{width:100%; aspect-ratio:2/2.6; object-fit:cover; object-position:50% 18%}
-.portrait-card::after{content:""; position:absolute; inset:0; background:linear-gradient(180deg, rgba(11,19,34,0) 55%, rgba(11,19,34,.85) 100%); pointer-events:none}
-.glare{position:absolute; inset:0; z-index:2; pointer-events:none; opacity:0; transition:opacity .4s; background:radial-gradient(420px circle at var(--gx,50%) var(--gy,30%), rgba(255,240,210,.16), transparent 60%)}
-.portrait:hover .glare{opacity:1}
-.sign{position:absolute; left:24px; right:24px; bottom:22px; z-index:3}
-.sign b{display:block; font-family:var(--serif); font-weight:500; font-size:clamp(24px,2.2vw,32px); line-height:1.1; color:#fff}
-.sign span{display:block; margin-top:6px; color:var(--mute-d); font-size:15px}
+/* ---------- манифест ---------- */
+.manifest{padding:clamp(110px, 15vw, 220px) var(--pad) clamp(90px, 11vw, 160px); background:var(--bone)}
+.manifest .label{margin-bottom:34px}
+.mtext{font-family:var(--disp); font-stretch:75%; font-weight:800; font-size:clamp(38px, 6vw, 104px); line-height:.98; letter-spacing:-.012em; max-width:15.5em}
+.mtext .w{transition:color .35s}
+.motion .mtext .w{color:rgba(15,15,15,.16)}
+.motion .mtext .w.on{color:var(--ink)}
+.mfoot{display:grid; grid-template-columns:1fr 1fr; gap:40px; margin-top:clamp(56px, 7vw, 100px); max-width:1100px}
+.mfoot p{font-size:18px; color:var(--mute)}
+.mfoot p b{color:var(--ink); font-weight:600}
 
-.facts{position:relative; border-top:1px solid var(--line-d); background:rgba(11,19,34,.6)}
-.facts ul{list-style:none; margin:0; padding:0; display:grid; grid-template-columns:repeat(4, 1fr)}
-.facts li{padding:28px 28px 30px 0; display:flex; flex-direction:column; gap:8px}
-.facts li + li{padding-left:28px; border-left:1px solid var(--line-d)}
-.facts b{font-family:var(--serif); font-weight:500; font-size:clamp(30px,3vw,44px); line-height:1; color:var(--text-d); letter-spacing:-.02em}
-.facts span{font-size:15px; line-height:1.45; color:var(--mute-d)}
+/* ---------- бегущая строка ---------- */
+.ticker{background:var(--ink); color:var(--bone); overflow:hidden; padding:26px 0}
+.ticker .belt{display:flex; width:max-content}
+.motion .ticker .belt{animation:belt 46s linear infinite}
+@keyframes belt{to{transform:translateX(-50%)}}
+.ticker ul{display:flex; align-items:center; gap:40px; padding:0 20px; margin:0; list-style:none}
+.ticker li{font-family:var(--disp); font-stretch:62.5%; font-weight:800; font-size:clamp(34px, 4vw, 60px); line-height:1; text-transform:uppercase; white-space:nowrap; display:flex; align-items:center; gap:40px}
+.ticker li::after{content:""; width:.42em; height:.42em; background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M10 0l2.4 7.6L20 10l-7.6 2.4L10 20l-2.4-7.6L0 10l7.6-2.4z' fill='%23E9E6E0'/%3E%3C/svg%3E") center/contain no-repeat}
 
-/* ---------- общие секции ---------- */
-section{position:relative}
-.light{background:var(--ivory); color:var(--text-l)}
-.sec{padding:clamp(88px,12vw,168px) 0}
-.eyebrow{display:flex; align-items:center; gap:14px; font-size:15px; color:var(--brass); margin-bottom:22px}
-.light .eyebrow{color:var(--brass-d)}
-.eyebrow::before{content:""; width:40px; height:1px; background:currentColor}
-.h2{font-size:clamp(36px,4.6vw,68px); line-height:1.05; letter-spacing:-.022em}
-.h2 em{font-style:italic; color:var(--brass)}
-.light .h2 em{color:var(--brass-d)}
-.motion .rv{opacity:0; transform:translateY(24px); transition:opacity .9s var(--ease), transform .9s var(--ease)}
-.motion .rv.in{opacity:1; transform:none}
-
-/* ---------- весы ---------- */
-.approach{background:var(--ink)}
-.approach-head{max-width:820px; padding-top:clamp(88px,12vw,160px)}
-.approach-head p{margin-top:24px; color:var(--mute-d); max-width:620px; font-size:18px}
-.scales-grid{display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:clamp(24px,5vw,80px)}
-.steps{padding:12vh 0 22vh}
-.step{min-height:62vh; display:flex; flex-direction:column; justify-content:center; padding:24px 0; color:var(--mute-d); transition:color .5s}
-.step .n{font-family:var(--serif); font-style:italic; font-size:20px; color:var(--mute-d); transition:color .5s}
-.step h3{font-size:clamp(34px,3.8vw,56px); line-height:1.05; margin:10px 0 18px; color:var(--mute-d); transition:color .5s}
-.step p{max-width:480px; font-size:18px}
-.step.on, .step.on h3{color:var(--text-d)}
-.step.on .n{color:var(--brass)}
-.scene{position:sticky; top:0; height:100vh; display:flex; align-items:center; justify-content:center}
-.scene svg{width:100%; max-width:600px; height:auto; overflow:visible}
-.scene .lbl{font-family:var(--serif); font-style:italic; font-size:26px; fill:var(--mute-d)}
-.scene .lbl.prot{fill:var(--brass)}
-.bal-note{position:absolute; bottom:9vh; left:0; right:0; text-align:center; font-family:var(--serif); font-style:italic; font-size:20px; color:var(--brass); opacity:0; transition:opacity .8s}
-.scene.balanced .bal-note{opacity:1}
-.shine{opacity:0; transition:opacity .8s}
-.scene.balanced .shine{opacity:1}
-.motion .scene.balanced .shine{animation:shine 3.2s ease-in-out infinite}
-@keyframes shine{0%,100%{opacity:.35} 50%{opacity:1}}
-.weight{opacity:0; transform:translateY(-26px); transition:opacity .45s, transform .55s var(--ease)}
-.weight.on{opacity:1; transform:none}
+/* ---------- кино: зал ---------- */
+.reel{position:relative; height:230vh; background:var(--ink)}
+.reel .stick{position:sticky; top:0; height:100svh; overflow:hidden}
+.frame{position:absolute; inset:0; overflow:hidden; transform-origin:50% 50%; will-change:transform}
+.motion .frame{transform:scale(var(--s, .42)); border-radius:var(--r, 28px)}
+.frame video{width:100%; height:100%; object-fit:cover}
+.frame::after{content:""; position:absolute; inset:0; background:linear-gradient(180deg, rgba(0,0,0,.35) 0%, rgba(0,0,0,0) 35%, rgba(0,0,0,.7) 100%)}
+.reel-cap{position:absolute; left:var(--pad); right:var(--pad); bottom:6vh; z-index:2; color:var(--text-d); display:grid; grid-template-columns:1.2fr 1fr; gap:40px; align-items:end}
+.motion .reel-cap{opacity:var(--o, 0); transform:translateY(calc((1 - var(--o, 0)) * 30px))}
+.reel-cap .big{font-size:clamp(70px, 11vw, 200px)}
+.reel-cap p{font-size:18px; color:#D8D4CC; max-width:440px; justify-self:end}
 
 /* ---------- практика ---------- */
-.practice-head{display:flex; flex-wrap:wrap; align-items:end; justify-content:space-between; gap:28px; margin-bottom:56px}
-.tabs{display:inline-flex; padding:5px; border-radius:999px; background:var(--stone); gap:4px}
-.tab{border:0; background:transparent; min-height:46px; padding:0 22px; border-radius:999px; cursor:pointer; font-weight:600; font-size:15px; color:var(--mute-l); transition:background-color .25s, color .25s}
-.tab:hover{color:var(--text-l)}
-.tab[aria-selected="true"]{background:var(--navy); color:var(--text-d)}
-.practice-grid{display:grid; grid-template-columns:minmax(0,1fr) minmax(0,.62fr); gap:clamp(32px,5vw,72px); align-items:start}
-.panel[hidden]{display:none}
-.list{list-style:none; margin:0; padding:0; display:grid; grid-template-columns:1fr 1fr; column-gap:48px}
-.list li{padding:28px 0 30px; border-top:1px solid var(--line-l); display:grid; grid-template-columns:44px 1fr; gap:4px 8px}
-.list .i{font-family:var(--serif); font-style:italic; color:var(--brass-d); font-size:18px; line-height:1.5}
-.list h3{font-size:24px; line-height:1.2; letter-spacing:-.01em}
-.list p{grid-column:2; color:var(--mute-l); font-size:16px; line-height:1.55; margin-top:6px}
-.motion .panel:not([hidden]) .list li{animation:fade .6s var(--ease) both}
-.motion .panel .list li:nth-child(2){animation-delay:.04s}.motion .panel .list li:nth-child(3){animation-delay:.08s}.motion .panel .list li:nth-child(4){animation-delay:.12s}.motion .panel .list li:nth-child(5){animation-delay:.16s}.motion .panel .list li:nth-child(6){animation-delay:.2s}.motion .panel .list li:nth-child(7){animation-delay:.24s}.motion .panel .list li:nth-child(8){animation-delay:.28s}
-.side{position:sticky; top:104px}
-.side figure{margin:0; border-radius:var(--r); overflow:hidden; background:var(--stone)}
-.side img{width:100%; aspect-ratio:4/5; object-fit:cover}
-.courts{margin-top:28px; padding:26px 26px 28px; border-radius:var(--r); background:var(--navy); color:var(--text-d)}
-.courts b{display:block; font-family:var(--serif); font-weight:500; font-size:24px; line-height:1.2}
-.courts p{margin-top:10px; color:var(--mute-d); font-size:16px}
+.practice{background:var(--bone); padding:clamp(100px, 12vw, 180px) var(--pad) clamp(90px, 10vw, 150px)}
+.p-head{display:flex; flex-wrap:wrap; justify-content:space-between; align-items:flex-end; gap:30px 60px; margin-bottom:clamp(40px, 5vw, 70px)}
+.p-head h2{font-size:clamp(72px, 13vw, 230px)}
+.switch{display:flex; flex-direction:column; align-items:flex-start; gap:2px}
+.switch button{background:none; border:0; padding:4px 0; cursor:pointer; font-family:var(--disp); font-stretch:75%; font-weight:800; font-size:clamp(28px, 2.8vw, 44px); line-height:1.05; color:rgba(15,15,15,.32); text-align:left; transition:color .3s; display:flex; align-items:center; gap:14px; min-height:44px}
+.switch button::before{content:""; width:0; height:.12em; background:var(--ink); transition:width .4s var(--ease)}
+.switch button:hover{color:rgba(15,15,15,.62)}
+.switch button[aria-selected="true"]{color:var(--ink)}
+.switch button[aria-selected="true"]::before{width:.9em}
+.rows{list-style:none; margin:0; padding:0; border-top:1.5px solid var(--ink)}
+.rows[hidden]{display:none}
+.rows li{border-bottom:1px solid var(--line)}
+.rows button{width:100%; display:grid; grid-template-columns:90px 1fr 40px; align-items:center; gap:16px; padding:22px 14px; background:transparent; border:0; text-align:left; cursor:pointer; transition:background-color .35s var(--ease), color .35s, padding .35s var(--ease)}
+.rows .n{font-family:var(--disp); font-stretch:87.5%; font-weight:600; font-size:16px; color:var(--mute); transition:color .35s}
+.rows .t{font-family:var(--disp); font-stretch:75%; font-weight:800; font-size:clamp(28px, 3.4vw, 54px); line-height:1; letter-spacing:-.008em}
+.rows .pl{width:26px; height:26px; justify-self:end; position:relative}
+.rows .pl::before, .rows .pl::after{content:""; position:absolute; left:0; right:0; top:50%; height:2px; margin-top:-1px; background:currentColor; transition:transform .4s var(--ease)}
+.rows .pl::after{transform:rotate(90deg)}
+.rows [aria-expanded="true"] .pl::after{transform:rotate(0)}
+@media (hover:hover) and (pointer:fine){
+  .rows button:hover{background:var(--ink); color:var(--bone); padding-left:30px}
+  .rows button:hover .n{color:var(--mute-d)}
+}
+.rows .body{display:grid; grid-template-rows:0fr; transition:grid-template-rows .5s var(--ease)}
+.rows .body > div{overflow:hidden}
+.rows .body p{padding:4px 14px 30px 120px; max-width:860px; font-size:19px; line-height:1.5; color:var(--mute)}
+.rows [aria-expanded="true"] + .body{grid-template-rows:1fr}
+.courts{margin-top:46px; display:grid; grid-template-columns:1fr 1fr; gap:40px; align-items:start}
+.courts b{font-family:var(--disp); font-stretch:75%; font-weight:800; font-size:clamp(26px, 2.6vw, 40px); line-height:1.02; display:block}
+.courts p{font-size:18px; color:var(--mute)}
+.peek{position:fixed; left:0; top:0; z-index:30; width:300px; aspect-ratio:4/5; pointer-events:none; overflow:hidden; border-radius:4px; opacity:0; transform:translate3d(-999px,0,0); transition:opacity .35s}
+.peek.on{opacity:1}
+.peek img{width:100%; height:100%; object-fit:cover}
 
-/* ---------- инстанции ---------- */
-.ladder{position:relative; overflow:hidden; background:var(--ink); isolation:isolate}
-.ladder .bg{position:absolute; inset:-8% 0 -8% 0; z-index:-2}
-.ladder .bg img{width:100%; height:100%; object-fit:cover; object-position:60% 50%}
-.ladder::after{content:""; position:absolute; inset:0; z-index:-1; background:linear-gradient(90deg, rgba(11,19,34,.95) 0%, rgba(11,19,34,.82) 45%, rgba(11,19,34,.86) 100%)}
-.ladder .wrap{display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:56px}
-.ladder .h2{max-width:560px}
-.ladder-intro p{margin-top:24px; color:var(--mute-d); max-width:500px; font-size:18px}
-.rungs{position:relative; list-style:none; margin:0; padding:0 0 0 44px; max-width:520px}
-.rungs::before, .rungs::after{content:""; position:absolute; left:9px; top:12px; bottom:12px; width:1px; background:var(--line-d)}
-.rungs::after{background:var(--brass); transform-origin:top; transform:scaleY(1)}
-.motion .rungs::after{transform:scaleY(var(--p,0))}
-.rungs li{position:relative; padding:0 0 36px}
-.rungs li:last-child{padding-bottom:0}
-.rungs li::before{content:""; position:absolute; left:-40px; top:9px; width:11px; height:11px; border-radius:50%; background:var(--ink); box-shadow:0 0 0 1px var(--brass)}
-.rungs li.top::before{background:var(--brass); box-shadow:0 0 0 6px rgba(201,164,104,.18)}
-.rungs b{display:block; font-family:var(--serif); font-weight:500; font-size:clamp(22px,2vw,28px); line-height:1.2; color:var(--text-d)}
-.rungs li.top b{color:var(--brass-hi)}
-.rungs span{display:block; margin-top:6px; color:var(--mute-d); font-size:16px}
+/* ---------- путь дела: горизонтальный проезд ---------- */
+.dark{background:var(--ink); color:var(--text-d)}
+.road{position:relative}
+.road .stick{position:sticky; top:0; height:100svh; overflow:hidden; display:flex; flex-direction:column; justify-content:center}
+.road-head{position:absolute; top:108px; left:var(--pad); right:var(--pad); display:flex; justify-content:space-between; align-items:baseline; gap:30px}
+.road-head h2{font-family:var(--disp); font-stretch:75%; font-weight:800; font-size:clamp(28px, 2.6vw, 42px); line-height:1.02; max-width:560px}
+.track{display:flex; padding:0 var(--pad); will-change:transform; margin-top:70px}
+.stage{flex:none; width:min(62vw, 880px); padding-right:7vw; display:flex; flex-direction:column; gap:22px}
+.stage .num{font-size:clamp(140px, 22vw, 360px); color:transparent; -webkit-text-stroke:1.5px rgba(236,233,227,.6); line-height:.78}
+.stage.hi .num{color:var(--text-d); -webkit-text-stroke:0}
+.stage h3{font-family:var(--disp); font-stretch:75%; font-weight:800; font-size:clamp(32px, 3.6vw, 58px); line-height:1}
+.stage p{font-size:18px; color:var(--mute-d); max-width:460px}
+.bar{position:absolute; left:var(--pad); right:var(--pad); bottom:7vh; height:2px; background:var(--line-d)}
+.bar i{position:absolute; inset:0; background:var(--text-d); transform-origin:left; transform:scaleX(var(--p, 0))}
 
 /* ---------- об адвокате ---------- */
-.about-grid{display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:clamp(40px,6vw,96px)}
-.quote{font-family:var(--serif); font-size:clamp(28px,3vw,42px); line-height:1.22; letter-spacing:-.015em; margin:0}
-.quote em{color:var(--brass-d)}
-.bio{margin-top:36px; display:grid; gap:18px; color:var(--mute-l); font-size:17px; max-width:600px}
-.bio strong{color:var(--text-l); font-weight:600}
-.regalia{list-style:none; margin:0; padding:0}
-.regalia li{display:grid; grid-template-columns:150px 1fr; gap:20px; padding:22px 0; border-top:1px solid var(--line-l)}
-.regalia li:last-child{border-bottom:1px solid var(--line-l)}
-.regalia dt, .regalia .k{font-family:var(--serif); font-style:italic; color:var(--brass-d); font-size:18px; line-height:1.4}
-.regalia .v{font-size:17px; line-height:1.5; color:var(--text-l)}
-.regalia .v small{display:block; color:var(--mute-l); font-size:15px; margin-top:4px}
+.about{background:var(--paper); padding:clamp(100px, 12vw, 180px) var(--pad)}
+.about-grid{display:grid; grid-template-columns:minmax(0, .9fr) minmax(0, 1.1fr); gap:clamp(40px, 6vw, 110px); align-items:start}
+.about figure{margin:0; position:sticky; top:96px}
+.about figure img{width:100%; height:auto; aspect-ratio:4/5.2; object-fit:cover; object-position:50% 15%}
+.about figcaption{margin-top:14px; display:flex; justify-content:space-between; font-family:var(--disp); font-stretch:87.5%; font-weight:600; font-size:15px; color:var(--mute)}
+.facts{display:grid; grid-template-columns:1fr 1fr; border-top:1.5px solid var(--ink)}
+.fact{padding:26px 0 30px; border-bottom:1px solid var(--line)}
+.fact:nth-child(odd){padding-right:24px; border-right:1px solid var(--line)}
+.fact:nth-child(even){padding-left:24px}
+.fact b{display:block; font-size:clamp(64px, 8vw, 132px)}
+.fact span{display:block; margin-top:12px; font-size:16px; line-height:1.45; color:var(--mute); max-width:290px}
+.quote{margin:clamp(56px, 6vw, 90px) 0 0; font-family:var(--disp); font-stretch:75%; font-weight:800; font-size:clamp(30px, 3.1vw, 50px); line-height:1.04; letter-spacing:-.008em}
+.bio{margin-top:34px; display:grid; gap:16px; font-size:18px; color:var(--mute); max-width:640px}
+.bio b{color:var(--ink); font-weight:600}
+.reg{list-style:none; margin:44px 0 0; padding:0; border-top:1.5px solid var(--ink)}
+.reg li{display:grid; grid-template-columns:170px 1fr; gap:20px; padding:20px 0; border-bottom:1px solid var(--line); font-size:17px; line-height:1.5}
+.reg .k{font-family:var(--disp); font-stretch:87.5%; font-weight:700; font-size:16px; color:var(--mute); padding-top:1px}
+.reg small{display:block; color:var(--mute); font-size:15px; margin-top:3px}
 
 /* ---------- тайна ---------- */
-.secret{background:var(--navy); overflow:hidden}
-.secret .wrap{display:grid; grid-template-columns:minmax(0,.8fr) minmax(0,1fr); gap:clamp(32px,6vw,96px); align-items:center}
-.secret figure{margin:0; border-radius:var(--r); overflow:hidden; background:#0f1626}
-.secret img{width:100%; aspect-ratio:4/5; object-fit:cover}
-.secret p{margin-top:24px; color:var(--mute-d); font-size:18px; max-width:540px}
-
-/* ---------- форматы ---------- */
-.formats-grid{display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:clamp(32px,5vw,80px); align-items:center}
-.formats figure{margin:0; border-radius:var(--r); overflow:hidden}
-.formats figure img{width:100%; aspect-ratio:3/2.2; object-fit:cover}
-.fmt{list-style:none; margin:40px 0 0; padding:0}
-.fmt li{padding:22px 0; border-top:1px solid var(--line-l); display:grid; grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr); gap:24px}
-.fmt li:last-child{border-bottom:1px solid var(--line-l)}
-.fmt b{font-family:var(--serif); font-weight:500; font-size:24px; line-height:1.2}
-.fmt span{color:var(--mute-l); font-size:16px}
+.secret{padding:clamp(100px, 12vw, 170px) var(--pad); display:grid; grid-template-columns:minmax(0, .85fr) minmax(0, 1.15fr); gap:clamp(40px, 6vw, 110px); align-items:center}
+.secret .vid{position:relative; aspect-ratio:1; overflow:hidden; border-radius:4px; background:#111}
+.secret .vid video{width:100%; height:100%; object-fit:cover}
+.secret h2{font-size:clamp(56px, 7.2vw, 124px); margin-top:26px}
+.secret p{margin-top:28px; font-size:18px; color:var(--mute-d); max-width:560px}
+.secret p + p{margin-top:14px}
 
 /* ---------- контакты ---------- */
-.contact{position:relative; overflow:hidden; isolation:isolate; background:var(--ink)}
-.contact .bg{position:absolute; inset:0; z-index:-2}
-.contact .bg img{width:100%; height:100%; object-fit:cover; object-position:50% 40%}
-.contact::after{content:""; position:absolute; inset:0; z-index:-1; background:linear-gradient(180deg, rgba(11,19,34,.82) 0%, rgba(11,19,34,.92) 60%, var(--ink) 100%)}
-.contact-grid{display:grid; grid-template-columns:minmax(0,1fr) minmax(0,.95fr); gap:clamp(40px,6vw,96px); align-items:start}
-.big-tel{display:inline-block; margin-top:36px; font-family:var(--serif); font-size:clamp(34px,4vw,58px); line-height:1; text-decoration:none; color:var(--text-d); letter-spacing:-.01em; transition:color .25s}
-.big-tel:hover{color:var(--brass-hi)}
-.channels{display:flex; flex-wrap:wrap; gap:10px; margin-top:28px}
-.channels .btn{min-height:48px; font-size:15px}
-.addr{margin-top:40px; display:grid; grid-template-columns:auto 1fr; gap:10px 24px; color:var(--mute-d); font-size:16px}
-.addr dt{color:var(--text-d)}
+.contact{position:relative; overflow:hidden; isolation:isolate; padding:clamp(110px, 12vw, 170px) var(--pad) clamp(90px, 10vw, 140px)}
+.contact .bgv{position:absolute; inset:0; z-index:-2}
+.contact .bgv video{width:100%; height:100%; object-fit:cover; opacity:.45}
+.contact::after{content:""; position:absolute; inset:0; z-index:-1; background:linear-gradient(180deg, var(--ink) 0%, rgba(15,15,15,.5) 30%, rgba(15,15,15,.72) 70%, var(--ink) 100%)}
+.phone{display:block; text-decoration:none; margin-top:26px}
+.phone span{display:inline-block; white-space:nowrap; font-size:16vw; transition:opacity .3s}
+.phone:hover span{opacity:.8}
+.c-grid{display:grid; grid-template-columns:minmax(0, 1fr) minmax(0, 1fr); gap:clamp(40px, 6vw, 100px); margin-top:clamp(50px, 6vw, 90px); align-items:start}
+.c-grid h2{font-family:var(--disp); font-stretch:75%; font-weight:800; font-size:clamp(34px, 4vw, 64px); line-height:1}
+.c-grid .lead{margin-top:20px; font-size:18px; color:var(--mute-d); max-width:480px}
+.chan{display:flex; flex-wrap:wrap; gap:10px; margin-top:30px}
+.addr{margin:40px 0 0; display:grid; grid-template-columns:auto 1fr; gap:12px 28px; font-size:16px; color:var(--mute-d)}
+.addr dt{color:var(--text-d); font-family:var(--disp); font-stretch:87.5%; font-weight:700}
 .addr dd{margin:0}
 .addr a{color:var(--text-d); text-decoration:none; border-bottom:1px solid var(--line-d)}
-.addr a:hover{border-color:var(--brass)}
-.form{background:rgba(22,34,58,.92); border:1px solid var(--line-d); border-radius:22px; padding:clamp(24px,3vw,40px)}
-.form h3{font-size:30px; line-height:1.15}
-.form > p{margin-top:10px; color:var(--mute-d); font-size:16px}
-.field{margin-top:20px}
-.field label{display:block; font-size:15px; font-weight:600; margin-bottom:8px; color:var(--text-d)}
-.field label .opt{font-weight:400; color:var(--mute-d)}
-.field input, .field select, .field textarea{width:100%; min-height:52px; padding:13px 16px; border-radius:12px; border:1px solid rgba(236,231,221,.22); background:rgba(11,19,34,.55); color:var(--text-d); font:16px/1.4 var(--sans); transition:border-color .2s, box-shadow .2s; -webkit-appearance:none; appearance:none}
-.field textarea{min-height:110px; resize:vertical}
-.field select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23A9B1C1' stroke-width='1.6'/%3E%3C/svg%3E"); background-repeat:no-repeat; background-position:right 16px center; padding-right:40px}
-.field select option{color:#111; background:#fff}
-.field input::placeholder, .field textarea::placeholder{color:#7F889B}
-.field input:focus, .field select:focus, .field textarea:focus{outline:none; border-color:var(--brass); box-shadow:0 0 0 3px rgba(201,164,104,.22)}
-.field.err input, .field.err select{border-color:#F08C7E}
-.field .msg{display:none; margin-top:8px; font-size:14px; color:#F4A598}
+.form{background:var(--bone); color:var(--ink); border-radius:6px; padding:clamp(24px, 3vw, 44px)}
+.form h3{font-family:var(--disp); font-stretch:75%; font-weight:800; font-size:36px; line-height:1}
+.form form > p{margin-top:10px; color:var(--mute); font-size:16px}
+.field{margin-top:22px}
+.field label{display:block; font-family:var(--disp); font-stretch:87.5%; font-weight:700; font-size:16px; margin-bottom:4px}
+.field label .opt{font-weight:500; color:var(--mute)}
+.field input, .field select, .field textarea{width:100%; min-height:50px; padding:12px 0; border:0; border-bottom:1.5px solid rgba(15,15,15,.35); border-radius:0; background:transparent; color:var(--ink); font:17px/1.4 var(--sans); -webkit-appearance:none; appearance:none; transition:border-color .2s}
+.field textarea{min-height:84px; resize:vertical}
+.field select{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%230F0F0F' stroke-width='1.6'/%3E%3C/svg%3E") no-repeat right 4px center; padding-right:28px; cursor:pointer}
+.field input::placeholder, .field textarea::placeholder{color:#7E786F}
+.field input:focus, .field select:focus, .field textarea:focus{outline:none; border-color:var(--ink)}
+.field.err input{border-color:#A3261C}
+.field .msg{display:none; margin-top:8px; font-size:14px; color:#A3261C}
 .field.err .msg{display:block}
-.consent{display:flex; gap:12px; align-items:flex-start; margin-top:20px; font-size:14px; line-height:1.5; color:var(--mute-d); cursor:pointer}
-.consent input{width:20px; height:20px; margin:1px 0 0; accent-color:var(--brass); flex:none; cursor:pointer}
-.consent a{color:var(--text-d)}
-.consent.err{color:#F4A598}
-.form .btn{width:100%; margin-top:24px}
-.form .note{margin-top:14px; font-size:14px; color:var(--mute-d); text-align:center}
-.done{display:none; text-align:left}
+.consent{display:flex; gap:12px; align-items:flex-start; margin-top:22px; font-size:14px; line-height:1.5; color:var(--mute); cursor:pointer}
+.consent input{width:20px; height:20px; margin:1px 0 0; accent-color:var(--ink); flex:none; cursor:pointer}
+.consent.err{color:#A3261C}
+.form .btn{width:100%; margin-top:26px}
+.done{display:none}
 .form.sent form{display:none}
 .form.sent .done{display:block}
-.done .ok{width:56px; height:56px; border-radius:50%; background:rgba(201,164,104,.16); display:flex; align-items:center; justify-content:center; color:var(--brass); margin-bottom:20px}
-.done .ok svg{width:26px; height:26px}
-.done p{margin-top:12px; color:var(--mute-d)}
+.done h3:focus{outline:none}
+.done p{margin-top:14px; color:var(--mute)}
 .done .row{display:flex; flex-wrap:wrap; gap:10px; margin-top:24px}
-.done .row .btn{width:auto; margin:0; min-height:46px; font-size:15px}
+.done .row .btn{width:auto; margin:0; min-height:48px; font-size:16px}
 
 /* ---------- подвал ---------- */
-footer{background:var(--ink); border-top:1px solid var(--line-d); padding:56px 0 calc(40px + env(safe-area-inset-bottom))}
-footer .wrap{display:grid; grid-template-columns:1.2fr 1fr 1fr; gap:40px; align-items:start}
-footer .logo{width:240px}
-footer p, footer a{color:var(--mute-d); font-size:15px; text-decoration:none}
-footer a:hover{color:var(--text-d)}
-footer nav{display:grid; gap:10px}
-.fine{grid-column:1/-1; display:flex; flex-wrap:wrap; justify-content:space-between; gap:12px 24px; padding-top:28px; border-top:1px solid var(--line-d)}
-.motion-btn{background:none; border:0; padding:0; cursor:pointer; color:var(--mute-d); font-size:15px; text-decoration:underline; text-underline-offset:3px}
-.motion-btn:hover{color:var(--text-d)}
+footer{background:var(--bone); padding:60px var(--pad) calc(40px + env(safe-area-inset-bottom))}
+.f-top{display:grid; grid-template-columns:1.3fr 1fr 1fr; gap:40px}
+footer .logo{width:230px}
+footer p, footer a{font-size:15px; color:var(--mute); text-decoration:none}
+footer a:hover{color:var(--ink)}
+footer nav{display:grid; gap:10px; align-content:start}
+.f-mark-box{margin-top:60px}
+.f-mark{display:inline-block; font-size:15vw; color:var(--ink); white-space:nowrap; line-height:.78}
+.fine{margin-top:26px; padding-top:22px; border-top:1px solid var(--line); display:flex; flex-wrap:wrap; justify-content:space-between; gap:12px 24px}
+.mbtn{background:none; border:0; padding:0; cursor:pointer; font-size:15px; color:var(--mute); text-decoration:underline; text-underline-offset:3px}
 
-/* ---------- мобильная панель и лист ---------- */
+/* ---------- мобильное ---------- */
 .dock{display:none}
-.sheet-bg{position:fixed; inset:0; z-index:80; background:rgba(4,8,16,.6); opacity:0; pointer-events:none; transition:opacity .3s}
-.sheet{position:fixed; left:0; right:0; bottom:0; z-index:81; background:var(--navy); border-radius:22px 22px 0 0; padding:12px 24px calc(28px + env(safe-area-inset-bottom)); transform:translateY(105%); transition:transform .45s var(--ease), visibility 0s .45s; visibility:hidden}
-.sheet .grab{width:40px; height:5px; border-radius:3px; background:rgba(236,231,221,.25); margin:0 auto 18px}
+.sheet-bg{position:fixed; inset:0; z-index:80; background:rgba(0,0,0,.5); opacity:0; pointer-events:none; transition:opacity .3s}
+.sheet{position:fixed; left:0; right:0; bottom:0; z-index:81; background:var(--bone); color:var(--ink); border-radius:18px 18px 0 0; padding:10px var(--pad) calc(26px + env(safe-area-inset-bottom)); transform:translateY(105%); visibility:hidden; transition:transform .45s var(--ease), visibility 0s .45s}
+.sheet .grab{width:40px; height:5px; border-radius:3px; background:rgba(15,15,15,.2); margin:0 auto 14px}
 .sheet nav{display:grid}
-.sheet nav a{display:flex; align-items:center; min-height:56px; font-family:var(--serif); font-size:26px; text-decoration:none; border-bottom:1px solid var(--line-d)}
+.sheet nav a{font-family:var(--disp); font-stretch:62.5%; font-weight:900; font-size:52px; line-height:1.05; text-transform:uppercase; text-decoration:none; border-bottom:1px solid var(--line); padding:6px 0}
 .sheet .btn{width:100%; margin-top:20px}
-.sheet .tel2{display:block; text-align:center; margin-top:14px; color:var(--mute-d); text-decoration:none}
 body.sheet-open .sheet-bg{opacity:1; pointer-events:auto}
-body.sheet-open .sheet{transition:transform .45s var(--ease); transform:none; visibility:visible; box-shadow:0 -20px 60px rgba(0,0,0,.4)}
+body.sheet-open .sheet{transform:none; visibility:visible; transition:transform .45s var(--ease)}
 body.sheet-open{overflow:hidden}
 
-/* ---------- адаптив ---------- */
 @media (max-width:1100px){
-  .nav{display:none}
-  .burger{display:inline-flex; margin-left:auto}
-  .top .tel{display:none}
-  .facts ul{grid-template-columns:1fr 1fr}
-  .facts li:nth-child(3){padding-left:0; border-left:0}
-  .facts li:nth-child(n+3){border-top:1px solid var(--line-d)}
-  .list{grid-template-columns:1fr}
+  .top nav, .top .tel, .top .cta{display:none}
+  .burger{display:inline-flex}
+  .hero-r{display:none}
+  .road-head{top:96px}
 }
 @media (max-width:900px){
-  .top .wrap{height:64px; gap:12px}
-  .logo{width:168px}
-  .top .btn{display:none}
-  .hero{padding-top:92px; min-height:auto}
-  .hero{padding-top:64px}
-  .hero-grid{display:flex; flex-direction:column; gap:0}
-  .hero::before{background:var(--ink)}
-  .portrait{order:-1; align-self:stretch; margin:0 calc(-1 * var(--pad)); perspective:none}
-  .portrait-card{border-radius:0}
-  .portrait-card img{aspect-ratio:4/4.3; object-position:50% 12%}
-  .portrait-card::after{background:linear-gradient(180deg, rgba(11,19,34,0) 40%, rgba(11,19,34,.75) 72%, var(--ink) 100%)}
-  .sign{display:none}
-  .hero-copy{position:relative; z-index:2; margin-top:-30vw; padding-bottom:40px}
-  .facts li{padding:22px 16px 24px 0}
-  .facts li + li{padding-left:16px}
-  .facts li:nth-child(3){padding-left:0}
-  .scales-grid{grid-template-columns:1fr; gap:0}
-  .scene{position:sticky; top:64px; height:42vh; z-index:2; background:linear-gradient(180deg, var(--ink) 80%, rgba(11,19,34,0))}
-  .scene svg{max-width:340px; height:100%}
-  .bal-note{bottom:4px; font-size:17px}
-  .scales-grid .scene{order:-1}
-  .steps{padding:2vh 0 12vh}
-  .step{min-height:56vh}
-  .practice-grid, .about-grid, .secret .wrap, .formats-grid, .contact-grid, .ladder .wrap{grid-template-columns:1fr}
-  .side{position:static}
-  .side figure{display:none}
-  .courts{margin-top:8px}
-  .tabs{display:grid; grid-template-columns:1fr 1.15fr 1.15fr; width:100%; border-radius:16px}
-  .tab{border-radius:12px; padding:8px 6px; line-height:1.2; min-height:52px}
-  .ladder::after{background:linear-gradient(180deg, rgba(11,19,34,.9) 0%, rgba(11,19,34,.94) 100%)}
-  .regalia li{grid-template-columns:1fr; gap:4px}
-  .fmt li{grid-template-columns:1fr; gap:6px}
-  .secret figure{max-width:420px}
-  footer .wrap{grid-template-columns:1fr}
-  .dock{position:fixed; left:12px; right:12px; bottom:calc(12px + env(safe-area-inset-bottom)); z-index:40; display:grid; grid-template-columns:1fr 1fr; gap:8px; padding:8px; border-radius:999px; background:rgba(22,34,58,.94); box-shadow:0 12px 40px rgba(0,0,0,.45), inset 0 0 0 1px var(--line-d); transform:translateY(160%); transition:transform .45s var(--ease)}
+  .reel-cap{grid-template-columns:1fr}
+  .reel-cap p{justify-self:start}
+  .about-grid, .secret, .c-grid, .courts, .mfoot{grid-template-columns:minmax(0,1fr)}
+  .secret h2{font-size:clamp(44px, 12.5vw, 96px)}
+  .about figure{position:static; max-width:520px}
+  .f-top{grid-template-columns:1fr 1fr}
+  .f-top > div:first-child{grid-column:1/-1}
+  .road{height:auto !important}
+  .road .stick{position:static; height:auto; padding:110px 0 80px}
+  .road-head{position:static; padding:0 var(--pad); flex-direction:column-reverse; gap:18px}
+  .track{flex-direction:column; transform:none !important; margin-top:30px}
+  .stage{width:auto; padding:28px 0 30px; border-top:1px solid var(--line-d); gap:16px}
+  .stage .num{font-size:110px}
+  .bar{display:none}
+}
+@media (max-width:760px){
+  .top .row{height:62px}
+  .logo{width:150px}
+  .hero{height:auto; min-height:0; max-height:none; padding-top:58px; display:flex; flex-direction:column}
+  .who{order:1}
+  .mast-wrap{order:2}
+  .hero-l{order:3}
+  .who{position:relative; left:auto; bottom:auto; transform:none; height:auto; width:100%; z-index:2}
+  .who img{width:100%; height:auto}
+  .mast-wrap{position:relative; left:auto; right:auto; bottom:auto; margin:-22vw var(--pad) 0; z-index:1}
+  .first{font-size:15vw}
+  .hero-l{position:relative; left:auto; top:auto; padding:28px var(--pad) 44px; max-width:none}
+  #mcta{display:flex; margin-top:24px; width:100%}
+  .reel{height:170vh}
+  .rows button{grid-template-columns:40px 1fr 24px; padding:20px 2px; gap:10px}
+  .rows .body p{padding:0 2px 26px 50px; font-size:17px}
+  .switch{flex-direction:row; flex-wrap:wrap; gap:0 18px}
+  .switch button{font-size:26px}
+  .switch button::before{display:none}
+  .switch button[aria-selected="true"]{text-decoration:underline; text-decoration-thickness:3px; text-underline-offset:7px}
+  .fact:nth-child(odd){padding-right:14px}
+  .fact:nth-child(even){padding-left:14px}
+  .fact span{font-size:14.5px}
+  .reg li{grid-template-columns:1fr; gap:2px}
+  .dock{position:fixed; left:10px; right:10px; bottom:calc(10px + env(safe-area-inset-bottom)); z-index:50; display:grid; grid-template-columns:1fr 1fr; gap:8px; padding:7px; border-radius:999px; background:var(--ink); color:var(--bone); box-shadow:0 14px 40px rgba(0,0,0,.35); transform:translateY(170%); transition:transform .45s var(--ease)}
   .dock.show{transform:none}
-  .dock .btn{min-height:48px; font-size:15px; padding:0 14px}
+  .dock .btn{min-height:48px; font-size:16px; padding:0 12px}
   footer{padding-bottom:calc(110px + env(safe-area-inset-bottom))}
 }
-@media (max-width:420px){
-  .facts ul{grid-template-columns:1fr 1fr}
-  .facts b{font-size:28px}
-  .facts span{font-size:14px}
-  .tab{font-size:14px}
-}
-@media (hover:none){ .glare{display:none} }
 </style>
 </head>
 <body>
 <a class="skip" href="#main">К содержанию</a>
 
-<header class="top" id="top">
-  <div class="wrap">
+<header class="top">
+  <div class="row">
     <a class="logo" href="#" aria-label="Московская коллегия адвокатов «Ваш Партнёр», наверх"><img src="img/logo.svg" alt="Московская коллегия адвокатов «Ваш Партнёр»" width="966" height="245"></a>
-    <nav class="nav" aria-label="Разделы">
-      <a href="#approach">Подход</a>
+    <nav aria-label="Разделы">
       <a href="#practice">Практика</a>
+      <a href="#road">Путь дела</a>
       <a href="#about">Об адвокате</a>
       <a href="#contact">Контакты</a>
     </nav>
     <a class="tel" href="tel:+79282706011">+7 928 270-60-11</a>
-    <a class="btn btn-brass" href="#contact">Консультация</a>
-    <button class="burger" type="button" aria-label="Открыть меню" aria-controls="sheet" aria-expanded="false" id="burger">
-      <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M2 6h16M2 14h16"/></svg>
+    <a class="cta" href="#contact">Консультация</a>
+    <button class="burger" type="button" id="burger" aria-label="Открыть меню" aria-controls="sheet" aria-expanded="false">
+      <svg viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 10h22M3 18h22"/></svg>
     </button>
   </div>
 </header>
 
 <main id="main">
 <!-- ===== Первый экран ===== -->
-<section class="hero" aria-labelledby="h1">
-  <div class="glow" aria-hidden="true"></div>
-  <div class="wrap hero-grid">
-    <div class="hero-copy">
-      <p class="kicker fade">Московская коллегия адвокатов «Ваш Партнёр»</p>
-      <h1 id="h1">
-        <span class="l"><span>Сохраняем активы,</span></span>
-        <span class="l"><span>репутацию <em>и свободу</em></span></span>
-        <span class="l"><span>вашего бизнеса</span></span>
-      </h1>
-      <p class="lead fade"><strong>Арминэ Григорян</strong>, адвокат, медиатор, кандидат юридических наук. Корпоративные и налоговые споры, банкротство, защита по экономическим делам, семейные и наследственные споры собственников. Москва и <span class="nw">Ростов-на-Дону</span>.</p>
-      <div class="hero-cta fade">
-        <a class="btn btn-brass" href="#contact">Записаться на консультацию</a>
-        <a class="btn btn-ghost" href="#practice">Направления практики</a>
-      </div>
-    </div>
-    <div class="portrait" id="portrait">
-      <div class="portrait-card" id="pcard">
-        <img src="img/portrait-1400.webp" srcset="img/portrait-800.webp 800w, img/portrait-1400.webp 1400w" sizes="(max-width:900px) 92vw, 40vw" alt="Арминэ Григорян, адвокат" width="1400" height="2095" fetchpriority="high">
-        <div class="glare" aria-hidden="true"></div>
-        <div class="sign"><b>Арминэ Григорян</b><span>Руководитель коллегии</span></div>
-      </div>
-    </div>
+<section class="hero" aria-label="Арминэ Григорян">
+  <div class="shade" aria-hidden="true"></div>
+  <div class="hero-l">
+    <h1><span class="sr">Арминэ Григорян. </span>Адвокат, медиатор, кандидат юридических наук</h1>
+    <p>Руководитель Московской коллегии адвокатов «Ваш Партнёр». Защита бизнеса, собственников и частных лиц в Москве и <span class="nw">Ростове-на-Дону</span>.</p>
+    <a class="btn btn-ink" href="#contact" id="mcta"><span>Записаться на консультацию</span></a>
   </div>
-  <div class="facts">
-    <div class="wrap">
-      <ul>
-        <li><b>15+ лет</b><span>юридической практики</span></li>
-        <li><b>ВС РФ</b><span>дела в судах всех инстанций, включая Верховный Суд</span></li>
-        <li><b>к. ю. н.</b><span>кандидат юридических наук, медиатор</span></li>
-        <li><b>2025</b><span>премия «Люди России», лучший адвокат по защите прав предпринимателей и экспертов</span></li>
-      </ul>
-    </div>
+  <div class="hero-r">
+    <p>Суды всех инстанций, включая Верховный Суд РФ. Корпоративные и налоговые споры, банкротство, защита по экономическим делам.</p>
+    <a class="btn btn-ink" href="#contact"><span>Записаться на консультацию</span><svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 9h13M10 4l5 5-5 5"/></svg></a>
+  </div>
+  <div class="who" id="who"><img src="img/cut-1200.webp" srcset="img/cut-720.webp 720w, img/cut-1200.webp 1200w" sizes="(max-width:760px) 100vw, 46vw" alt="Арминэ Григорян" width="1200" height="1781" fetchpriority="high"></div>
+  <div class="mast-wrap" id="mastWrap" aria-hidden="true">
+    <span class="d first"><span class="ln"><span style="--i:0">Арминэ</span></span></span>
+    <span class="d mast" id="mast"></span>
   </div>
 </section>
 
-<!-- ===== Подход: весы ===== -->
-<section class="approach" id="approach" aria-labelledby="h-approach">
-  <div class="wrap">
-    <div class="approach-head rv">
-      <p class="eyebrow">Подход</p>
-      <h2 class="h2" id="h-approach">Защита начинается <em>задолго</em> до спора</h2>
-      <p>Арминэ Григорян относится к праву как к инструменту управления рисками бизнеса. Результат измеряется тем, удалось ли сохранить активы, репутацию и свободу работать.</p>
+<!-- ===== Манифест ===== -->
+<section class="manifest" aria-labelledby="h-man">
+  <p class="label"><span>Подход</span><i>01</i></p>
+  <h2 class="sr" id="h-man">Подход</h2>
+  <p class="mtext" id="mtext">Защита начинается задолго до спора. Мы сохраняем активы, репутацию и свободу бизнеса: предвидим риски, выстраиваем стратегию и доводим дело до результата.</p>
+  <div class="mfoot">
+    <p><b>Право как ресурс.</b> Для Арминэ Григорян право работает как инструмент управления рисками, на котором бизнес держится и растёт.</p>
+    <p><b>Превентивная защита.</b> Проверка договоров, сделок с долями и корпоративной структуры, сопровождение налоговых проверок, пока они не стали спором.</p>
+  </div>
+</section>
+
+<div class="ticker" aria-hidden="true">
+  <div class="belt">
+    <ul><li>Консультации</li><li>Подготовка документов</li><li>Переговоры и медиация</li><li>Суды всех инстанций</li><li>Защита по уголовным делам</li><li>Сопровождение бизнеса</li></ul>
+    <ul><li>Консультации</li><li>Подготовка документов</li><li>Переговоры и медиация</li><li>Суды всех инстанций</li><li>Защита по уголовным делам</li><li>Сопровождение бизнеса</li></ul>
+  </div>
+</div>
+
+<!-- ===== Кино ===== -->
+<section class="reel" id="reel" aria-label="Практика в судах">
+  <div class="stick">
+    <div class="frame" id="frame">
+      <video id="vHall" muted loop playsinline preload="none" poster="v/hall.webp" aria-hidden="true"><source src="v/hall.mp4" type="video/mp4"></video>
     </div>
-    <div class="scales-grid">
-      <div class="steps" id="steps">
-        <article class="step" data-step="1">
-          <span class="n">01</span>
-          <h3>Предвидеть риски</h3>
-          <p>Проверка договоров, сделок с долями и корпоративной структуры, сопровождение налоговых проверок. Слабые места видно заранее.</p>
-        </article>
-        <article class="step" data-step="2">
-          <span class="n">02</span>
-          <h3>Формировать стратегию</h3>
-          <p>Правовая позиция строится под цель собственника: сохранить актив, договориться с партнёром или выиграть дело в суде.</p>
-        </article>
-        <article class="step" data-step="3">
-          <span class="n">03</span>
-          <h3>Защищать интересы</h3>
-          <p>Переговоры и медиация, суды всех инстанций вплоть до Верховного Суда РФ, защита по уголовным делам экономической направленности.</p>
-        </article>
-        <article class="step" data-step="4">
-          <span class="n">04</span>
-          <h3>Создавать условия для развития</h3>
-          <p>После спора у бизнеса остаются выверенные договоры и процедуры. С ними компания растёт спокойнее.</p>
-        </article>
-      </div>
-      <div class="scene" id="scene" aria-hidden="true">
-        <svg viewBox="0 0 600 560" role="presentation">
-          <defs>
-            <linearGradient id="brass" x1="0" y1="0" x2="1" y2="1">
-              <stop offset="0" stop-color="#E9D2A4"/><stop offset=".5" stop-color="#C9A468"/><stop offset="1" stop-color="#8E6B33"/>
-            </linearGradient>
-            <linearGradient id="beamShine" x1="0" y1="0" x2="1" y2="0">
-              <stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#FFF4DC" stop-opacity=".95"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
-            </linearGradient>
-          </defs>
-          <!-- основание -->
-          <path d="M210 528h180l-14-22H224z" fill="url(#brass)"/>
-          <rect x="236" y="496" width="128" height="12" rx="3" fill="#8E6B33"/>
-          <!-- колонна -->
-          <rect x="294" y="132" width="12" height="366" rx="6" fill="url(#brass)"/>
-          <circle cx="300" cy="104" r="12" fill="url(#brass)"/>
-          <path d="M300 116v16" stroke="#C9A468" stroke-width="4"/>
-          <!-- коромысло -->
-          <g id="beam">
-            <rect x="86" y="126" width="428" height="8" rx="4" fill="url(#brass)"/>
-            <rect class="shine" x="86" y="126" width="428" height="3" rx="1.5" fill="url(#beamShine)"/>
-            <circle cx="300" cy="130" r="10" fill="#0B1322" stroke="#C9A468" stroke-width="3"/>
-            <circle cx="90" cy="130" r="6" fill="#C9A468"/>
-            <circle cx="510" cy="130" r="6" fill="#C9A468"/>
-          </g>
-          <!-- чаша риска -->
-          <g id="panL">
-            <path d="M0 0L-78 176M0 0L78 176M0 0V176" stroke="#A9B1C1" stroke-opacity=".55" stroke-width="1.4" fill="none"/>
-            <path d="M-96 176h192c-8 34-44 52-96 52s-88-18-96-52z" fill="url(#brass)"/>
-            <ellipse cx="-30" cy="164" rx="30" ry="14" fill="#2A3550"/>
-            <ellipse cx="26" cy="166" rx="26" ry="12" fill="#323E5C"/>
-            <ellipse cx="-2" cy="146" rx="24" ry="12" fill="#3A4766"/>
-            <text class="lbl" x="0" y="272" text-anchor="middle">Риск</text>
-          </g>
-          <!-- чаша защиты -->
-          <g id="panR">
-            <path d="M0 0L-78 176M0 0L78 176M0 0V176" stroke="#A9B1C1" stroke-opacity=".55" stroke-width="1.4" fill="none"/>
-            <path d="M-96 176h192c-8 34-44 52-96 52s-88-18-96-52z" fill="url(#brass)"/>
-            <rect class="weight" data-w="1" x="-56" y="154" width="112" height="20" rx="3" fill="#E9D2A4"/>
-            <rect class="weight" data-w="2" x="-44" y="132" width="88" height="20" rx="3" fill="#D9BC86"/>
-            <rect class="weight" data-w="3" x="-32" y="110" width="64" height="20" rx="3" fill="#C9A468"/>
-            <text class="lbl prot" x="0" y="272" text-anchor="middle">Защита</text>
-          </g>
-        </svg>
-        <p class="bal-note">Равновесие</p>
-      </div>
+    <div class="reel-cap" id="reelCap">
+      <p class="d big">15+ лет<br>в&nbsp;судах</p>
+      <p>Сложные судебные споры и представление интересов доверителей в судах различных инстанций, включая Верховный Суд Российской Федерации.</p>
     </div>
   </div>
 </section>
 
 <!-- ===== Практика ===== -->
-<section class="light sec" id="practice" aria-labelledby="h-practice">
-  <div class="wrap">
-    <div class="practice-head">
-      <div class="rv">
-        <p class="eyebrow">Практика</p>
-        <h2 class="h2" id="h-practice">С чем приходят <em>в коллегию</em></h2>
-      </div>
-      <div class="tabs" role="tablist" aria-label="Направления">
-        <button class="tab" role="tab" id="t-biz" aria-controls="p-biz" aria-selected="true">Бизнесу</button>
-        <button class="tab" role="tab" id="t-ppl" aria-controls="p-ppl" aria-selected="false" tabindex="-1">Частным лицам</button>
-        <button class="tab" role="tab" id="t-crm" aria-controls="p-crm" aria-selected="false" tabindex="-1">Уголовная защита</button>
-      </div>
-    </div>
-    <div class="practice-grid">
-      <div>
-        <div class="panel" role="tabpanel" id="p-biz" aria-labelledby="t-biz">
-          <ol class="list">
-            <li><span class="i">01</span><h3>Корпоративное право</h3><p>Регистрация компаний, сделки с долями, споры между участниками, защита активов.</p></li>
-            <li><span class="i">02</span><h3>Договоры и арбитражные споры</h3><p>Поставка, подряд, аренда, лизинг. Взыскание задолженности, неустойки и убытков.</p></li>
-            <li><span class="i">03</span><h3>Налоговое и таможенное право</h3><p>Сопровождение проверок, возражения на акты, оспаривание доначислений и штрафов.</p></li>
-            <li><span class="i">04</span><h3>Банкротство организаций</h3><p>Реестр кредиторов, оспаривание сделок, защита от субсидиарной ответственности.</p></li>
-            <li><span class="i">05</span><h3>Госзакупки и конкуренция</h3><p>Жалобы в ФАС, споры о включении в реестр недобросовестных поставщиков.</p></li>
-            <li><span class="i">06</span><h3>Интеллектуальная собственность</h3><p>Товарные знаки, авторские и патентные права, лицензии, защита от контрафакта.</p></li>
-            <li><span class="i">07</span><h3>Медиаправо и цифровой бизнес</h3><p>Маркировка рекламы, персональные данные, проверка сайтов, защита деловой репутации.</p></li>
-            <li><span class="i">08</span><h3>Сопровождение бизнеса</h3><p>Кадровые вопросы, лицензирование, экологические требования, проверки.</p></li>
-          </ol>
-        </div>
-        <div class="panel" role="tabpanel" id="p-ppl" aria-labelledby="t-ppl" hidden>
-          <ol class="list">
-            <li><span class="i">01</span><h3>Семья и дети</h3><p>Развод, алименты, раздел имущества, брачный договор, споры о детях.</p></li>
-            <li><span class="i">02</span><h3>Наследство</h3><p>Принятие наследства, восстановление срока, оспаривание завещания, раздел имущества.</p></li>
-            <li><span class="i">03</span><h3>Жильё и земля</h3><p>Проверка сделок, споры с застройщиками, выселение, определение границ участка.</p></li>
-            <li><span class="i">04</span><h3>Гражданские и потребительские споры</h3><p>Возврат денег за товары и услуги, взыскание долгов, возмещение вреда, защита репутации.</p></li>
-            <li><span class="i">05</span><h3>Трудовые и социальные права</h3><p>Споры об увольнении, невыплате зарплаты, назначении пенсий, пособий и льгот.</p></li>
-            <li><span class="i">06</span><h3>Кредиты, страхование и ДТП</h3><p>Споры с банками и страховщиками, взыскание ущерба после ДТП, банкротство граждан.</p></li>
-            <li><span class="i">07</span><h3>Административные и миграционные дела</h3><p>Обжалование штрафов, решений о выдворении и запрете на въезд, споры с органами власти.</p></li>
-            <li><span class="i">08</span><h3>Военное и медицинское право</h3><p>Защита прав военнослужащих и их семей. Споры о качестве лечения и вреде здоровью.</p></li>
-          </ol>
-        </div>
-        <div class="panel" role="tabpanel" id="p-crm" aria-labelledby="t-crm" hidden>
-          <ol class="list">
-            <li><span class="i">01</span><h3>Задержание, обыск, допрос</h3><p>Помощь в первые часы, когда ошибки обходятся дороже всего.</p></li>
-            <li><span class="i">02</span><h3>Следствие и суд</h3><p>Защита на предварительном следствии и в суде, в том числе по экономическим делам.</p></li>
-            <li><span class="i">03</span><h3>Представительство потерпевших</h3><p>Защита интересов пострадавшей стороны на следствии и в суде.</p></li>
-            <li><span class="i">04</span><h3>Защита руководителей и собственников</h3><p>Уголовно-правовая защита по делам экономической направленности, сохранение активов и репутации.</p></li>
-          </ol>
-        </div>
-      </div>
-      <aside class="side">
-        <figure><img src="img/desk-900.webp" srcset="img/desk-900.webp 900w, img/desk-1600.webp 1600w" sizes="30vw" alt="Документы, перо и весы на рабочем столе" width="900" height="598" loading="lazy"></figure>
-        <div class="courts">
-          <b>Суды всех инстанций, включая Верховный Суд РФ</b>
-          <p>Обжалование судебных актов и сопровождение исполнительного производства, пока решение не исполнено.</p>
-        </div>
-      </aside>
+<section class="practice light" id="practice" aria-labelledby="h-pr">
+  <div class="p-head">
+    <h2 class="d" id="h-pr">Практика</h2>
+    <div class="switch" role="tablist" aria-label="Кому">
+      <button role="tab" id="t1" aria-controls="r1" aria-selected="true">Бизнесу</button>
+      <button role="tab" id="t2" aria-controls="r2" aria-selected="false" tabindex="-1">Частным лицам</button>
+      <button role="tab" id="t3" aria-controls="r3" aria-selected="false" tabindex="-1">Уголовная защита</button>
     </div>
   </div>
+
+  <ol class="rows" id="r1" role="tabpanel" aria-labelledby="t1" data-peek="img/bw-desk-1000.webp">
+    <li><button aria-expanded="false"><span class="n">01</span><span class="t">Корпоративное право</span><span class="pl"></span></button><div class="body"><div><p>Регистрация компаний, сделки с долями, споры между участниками, защита активов.</p></div></div></li>
+    <li><button aria-expanded="false"><span class="n">02</span><span class="t">Договоры и арбитражные споры</span><span class="pl"></span></button><div class="body"><div><p>Поставка, подряд, аренда, лизинг. Взыскание задолженности, неустойки и убытков.</p></div></div></li>
+    <li><button aria-expanded="false"><span class="n">03</span><span class="t">Налоговое и таможенное право</span><span class="pl"></span></button><div class="body"><div><p>Сопровождение проверок, возражения на акты, оспаривание доначислений и штрафов.</p></div></div></li>
+    <li><button aria-expanded="false"><span class="n">04</span><span class="t">Банкротство организаций</span><span class="pl"></span></button><div class="body"><div><p>Реестр кредиторов, оспаривание сделок, защита от субсидиарной ответственности.</p></div></div></li>
+    <li><button aria-expanded="false"><span class="n">05</span><span class="t">Госзакупки и конкуренция</span><span class="pl"></span></button><div class="body"><div><p>Жалобы в ФАС, споры о включении в реестр недобросовестных поставщиков.</p></div></div></li>
+    <li><button aria-expanded="false"><span class="n">06</span><span class="t">Интеллектуальная собственность</span><span class="pl"></span></button><div class="body"><div><p>Товарные знаки, авторские и патентные права, лицензии, защита от контрафакта.</p></div></div></li>
+    <li><button aria-expanded="false"><span class="n">07</span><span class="t">Медиаправо и цифровой бизнес</span><span class="pl"></span></button><div class="body"><div><p>Маркировка рекламы, персональные данные, проверка сайтов, защита деловой репутации.</p></div></div></li>
+    <li><button aria-expanded="false"><span class="n">08</span><span class="t">Сопровождение бизнеса</span><span class="pl"></span></button><div class="body"><div><p>Кадровые вопросы, лицензирование, экологические требования, проверки.</p></div></div></li>
+  </ol>
+  <ol class="rows" id="r2" role="tabpanel" aria-labelledby="t2" data-peek="img/bw-talks-1000.webp" hidden>
+    <li><button aria-expanded="false"><span class="n">01</span><span class="t">Семья и дети</span><span class="pl"></span></button><div class="body"><div><p>Развод, алименты, раздел имущества, брачный договор, споры о детях.</p></div></div></li>
+    <li><button aria-expanded="false"><span class="n">02</span><span class="t">Наследство</span><span class="pl"></span></button><div class="body"><div><p>Принятие наследства, восстановление срока, оспаривание завещания, раздел имущества.</p></div></div></li>
+    <li><button aria-expanded="false"><span class="n">03</span><span class="t">Жильё и земля</span><span class="pl"></span></button><div class="body"><div><p>Проверка сделок, споры с застройщиками, выселение, определение границ участка.</p></div></div></li>
+    <li><button aria-expanded="false"><span class="n">04</span><span class="t">Гражданские и потребительские споры</span><span class="pl"></span></button><div class="body"><div><p>Возврат денег за товары и услуги, взыскание долгов, возмещение вреда, защита репутации.</p></div></div></li>
+    <li><button aria-expanded="false"><span class="n">05</span><span class="t">Трудовые и социальные права</span><span class="pl"></span></button><div class="body"><div><p>Споры об увольнении, невыплате зарплаты, назначении пенсий, пособий и льгот.</p></div></div></li>
+    <li><button aria-expanded="false"><span class="n">06</span><span class="t">Кредиты, страхование и ДТП</span><span class="pl"></span></button><div class="body"><div><p>Споры с банками и страховщиками, взыскание ущерба после ДТП, банкротство граждан.</p></div></div></li>
+    <li><button aria-expanded="false"><span class="n">07</span><span class="t">Административные и миграционные дела</span><span class="pl"></span></button><div class="body"><div><p>Обжалование штрафов, решений о выдворении и запрете на въезд, споры с органами власти.</p></div></div></li>
+    <li><button aria-expanded="false"><span class="n">08</span><span class="t">Военное и медицинское право</span><span class="pl"></span></button><div class="body"><div><p>Защита прав военнослужащих и их семей. Споры о качестве лечения и вреде здоровью.</p></div></div></li>
+  </ol>
+  <ol class="rows" id="r3" role="tabpanel" aria-labelledby="t3" data-peek="img/bw-hall-1000.webp" hidden>
+    <li><button aria-expanded="false"><span class="n">01</span><span class="t">Задержание, обыск, допрос</span><span class="pl"></span></button><div class="body"><div><p>Помощь в первые часы, когда ошибка обходится дороже всего.</p></div></div></li>
+    <li><button aria-expanded="false"><span class="n">02</span><span class="t">Следствие и суд</span><span class="pl"></span></button><div class="body"><div><p>Защита на предварительном следствии и в суде, в том числе по экономическим делам.</p></div></div></li>
+    <li><button aria-expanded="false"><span class="n">03</span><span class="t">Защита руководителей и собственников</span><span class="pl"></span></button><div class="body"><div><p>Уголовно-правовая защита по делам экономической направленности, сохранение активов и репутации.</p></div></div></li>
+    <li><button aria-expanded="false"><span class="n">04</span><span class="t">Представительство потерпевших</span><span class="pl"></span></button><div class="body"><div><p>Защита интересов пострадавшей стороны на следствии и в суде.</p></div></div></li>
+  </ol>
+
+  <div class="courts">
+    <b>Ведение дел в судах всех инстанций, включая Верховный Суд РФ</b>
+    <p>Обжалование судебных актов и сопровождение исполнительного производства, пока решение не исполнено.</p>
+  </div>
+  <div class="peek" id="peek" aria-hidden="true"><img src="img/bw-desk-1000.webp" alt="" width="1000" height="664" loading="lazy"></div>
 </section>
 
-<!-- ===== Инстанции ===== -->
-<section class="ladder sec" aria-labelledby="h-ladder">
-  <div class="bg" id="hallbg" aria-hidden="true"><img src="img/hall-1200.webp" srcset="img/hall-1200.webp 1200w, img/hall-2200.webp 2200w" sizes="100vw" alt="" width="1200" height="679" loading="lazy"></div>
-  <div class="wrap">
-    <div class="ladder-intro rv">
-      <p class="eyebrow">Путь дела</p>
-      <h2 class="h2" id="h-ladder">От первой встречи <em>до Верховного Суда</em></h2>
-      <p>Одна команда ведёт дело на каждой стадии. Не нужно заново пересказывать историю новому юристу, если спор пошёл дальше.</p>
+<!-- ===== Путь дела ===== -->
+<section class="road dark" id="road" aria-labelledby="h-road">
+  <div class="stick">
+    <div class="road-head">
+      <h2 id="h-road">От первой встречи до Верховного Суда. Одна команда на каждой стадии.</h2>
+      <p class="label"><span>Путь дела</span><i>02</i></p>
     </div>
-    <ol class="rungs" id="rungs">
-      <li><b>Досудебная стадия</b><span>Претензии, переговоры, медиация. Многие споры заканчиваются здесь.</span></li>
-      <li><b>Первая инстанция</b><span>Суды общей юрисдикции и арбитражные суды.</span></li>
-      <li><b>Апелляция</b><span>Обжалование решения, которое не устроило.</span></li>
-      <li><b>Кассация</b><span>Проверка законности судебных актов.</span></li>
-      <li class="top"><b>Верховный Суд Российской Федерации</b><span>Представление интересов доверителей в высшей инстанции.</span></li>
-      <li><b>Исполнение решения</b><span>Сопровождение исполнительного производства до результата.</span></li>
-    </ol>
+    <div class="track" id="track">
+      <article class="stage"><span class="d num">01</span><h3>Досудебная стадия</h3><p>Претензии, переговоры и медиация. Многие споры заканчиваются здесь, без суда.</p></article>
+      <article class="stage"><span class="d num">02</span><h3>Первая инстанция</h3><p>Суды общей юрисдикции и арбитражные суды.</p></article>
+      <article class="stage"><span class="d num">03</span><h3>Апелляция</h3><p>Обжалование решения, которое не устроило.</p></article>
+      <article class="stage"><span class="d num">04</span><h3>Кассация</h3><p>Проверка законности судебных актов.</p></article>
+      <article class="stage hi"><span class="d num">ВС</span><h3>Верховный Суд Российской Федерации</h3><p>Представление интересов доверителей в высшей инстанции.</p></article>
+      <article class="stage"><span class="d num">06</span><h3>Исполнение решения</h3><p>Сопровождение исполнительного производства до результата.</p></article>
+    </div>
+    <div class="bar" aria-hidden="true"><i id="bar"></i></div>
   </div>
 </section>
 
 <!-- ===== Об адвокате ===== -->
-<section class="light sec" id="about" aria-labelledby="h-about">
-  <div class="wrap about-grid">
-    <div class="rv">
-      <p class="eyebrow">Об адвокате</p>
+<section class="about" id="about" aria-labelledby="h-about">
+  <div class="about-grid">
+    <figure>
+      <img src="img/bw-portrait-1200.webp" srcset="img/bw-portrait-700.webp 700w, img/bw-portrait-1200.webp 1200w" sizes="(max-width:900px) 92vw, 42vw" alt="Арминэ Григорян, портрет" width="1200" height="1795" loading="lazy">
+      <figcaption><span>Арминэ Арамовна Григорян</span><span>Москва</span></figcaption>
+    </figure>
+    <div>
+      <p class="label" style="margin-bottom:28px"><span>Об адвокате</span><i>03</i></p>
       <h2 class="sr" id="h-about">Арминэ Григорян</h2>
-      <blockquote class="quote">«Эффективная адвокатская защита начинается задолго до возникновения спора, а её результат определяется <em>способностью сохранить активы, репутацию и свободу</em> предпринимательской деятельности»</blockquote>
-      <div class="bio">
-        <p><strong>Арминэ Григорян</strong> руководит Московской коллегией адвокатов «Ваш Партнёр». Коллегия объединяет специалистов разных отраслей права и ведёт комплексное сопровождение российского бизнеса.</p>
-        <p>Ключевое направление практики: правовая защита бизнеса, его собственников и руководителей, сохранение капитала, активов и деловой репутации. В том числе семейные и наследственные споры, которые затрагивают имущество собственников бизнеса.</p>
+      <div class="facts">
+        <div class="fact"><b class="d">15+</b><span>лет юридической практики</span></div>
+        <div class="fact"><b class="d">ВС РФ</b><span>дела в судах всех инстанций, включая Верховный Суд</span></div>
+        <div class="fact"><b class="d">К.Ю.Н.</b><span>кандидат юридических наук, медиатор</span></div>
+        <div class="fact"><b class="d">2025</b><span>премия «Люди России», лучший адвокат по защите прав предпринимателей и экспертов</span></div>
       </div>
-    </div>
-    <ul class="regalia rv">
-      <li><span class="k">Статус</span><span class="v">Адвокат, медиатор, кандидат юридических наук</span></li>
-      <li><span class="k">Практика</span><span class="v">Более 15 лет, сложные судебные споры<small>Представление интересов доверителей в судах различных инстанций, включая Верховный Суд РФ</small></span></li>
-      <li><span class="k">Награда</span><span class="v">Премия «Люди России 2025»<small>Номинация «Лучший адвокат по защите прав предпринимателей и экспертов»</small></span></li>
-      <li><span class="k">Наука</span><span class="v">Автор научно-практических публикаций<small>Старший специалист юридической клиники при Московском государственном педагогическом университете</small></span></li>
-      <li><span class="k">Медиа</span><span class="v">Эксперт федеральных СМИ, ТВ-эксперт<small>Член Союза пиарщиков России</small></span></li>
-      <li><span class="k">Выступления</span><span class="v">Спикер форума «Медиабиз. Люди 2026»<small>29 ноября 2026, сессия «ИИ — создавая будущее вместе»</small></span></li>
-    </ul>
-  </div>
-</section>
-
-<!-- ===== Адвокатская тайна ===== -->
-<section class="secret sec" aria-labelledby="h-secret">
-  <div class="wrap">
-    <figure class="rv"><img src="img/themis-800.webp" srcset="img/themis-800.webp 800w, img/themis-1400.webp 1400w" sizes="(max-width:900px) 92vw, 36vw" alt="Бронзовая статуя Фемиды с весами" width="800" height="1000" loading="lazy"></figure>
-    <div class="rv">
-      <p class="eyebrow">Конфиденциально</p>
-      <h2 class="h2" id="h-secret">Всё, что вы&nbsp;расскажете, <em class="nw">остаётся между нами</em></h2>
-      <p>Сведения, которые доверитель сообщает адвокату, защищены адвокатской тайной по закону. Адвокат не вправе их разглашать и не может быть допрошен о них в качестве свидетеля.</p>
-      <p>Поэтому на консультации можно говорить прямо: о слабых местах сделки, о долгах, о том, что пошло не так. От полноты картины зависит стратегия.</p>
-    </div>
-  </div>
-</section>
-
-<!-- ===== Форматы ===== -->
-<section class="light sec formats" aria-labelledby="h-formats">
-  <div class="wrap formats-grid">
-    <figure class="rv"><img src="img/talks-900.webp" srcset="img/talks-900.webp 900w, img/talks-1600.webp 1600w" sizes="(max-width:900px) 92vw, 46vw" alt="Переговоры за столом, документы и перо" width="900" height="598" loading="lazy"></figure>
-    <div class="rv">
-      <p class="eyebrow">Как работаем</p>
-      <h2 class="h2" id="h-formats">Формат подбираем <em>под задачу</em></h2>
-      <ul class="fmt">
-        <li><b>Консультация</b><span>Разбор ситуации, оценка рисков и понятный план действий.</span></li>
-        <li><b>Подготовка документов</b><span>Договоры, претензии, иски, жалобы, возражения на акты проверок.</span></li>
-        <li><b>Переговоры и медиация</b><span>Урегулирование спора без суда, когда так выгоднее доверителю.</span></li>
-        <li><b>Ведение дела</b><span>Представительство в суде, на следствии и в исполнительном производстве.</span></li>
-        <li><b>Сопровождение бизнеса</b><span>Постоянная юридическая поддержка компании и её собственников.</span></li>
+      <p class="quote">«Эффективная адвокатская защита начинается задолго до возникновения спора, а её результат определяется способностью сохранить активы, репутацию и свободу предпринимательской деятельности»</p>
+      <div class="bio">
+        <p><b>Арминэ Григорян</b> руководит Московской коллегией адвокатов «Ваш Партнёр». Коллегия объединяет специалистов разных отраслей права и ведёт комплексное сопровождение российского бизнеса.</p>
+        <p>Ключевое направление: правовая защита бизнеса, его собственников и руководителей, сохранение капитала, активов и деловой репутации. В том числе семейные и наследственные споры, которые затрагивают имущество собственников бизнеса.</p>
+      </div>
+      <ul class="reg">
+        <li><span class="k">Наука</span><span>Автор научно-практических публикаций<small>Старший специалист юридической клиники при Московском государственном педагогическом университете</small></span></li>
+        <li><span class="k">Медиа</span><span>Эксперт федеральных СМИ, ТВ-эксперт<small>Член Союза пиарщиков России</small></span></li>
+        <li><span class="k">Выступления</span><span>Спикер форума «Медиабиз. Люди 2026»<small>29 ноября 2026, сессия «ИИ — создавая будущее вместе»</small></span></li>
       </ul>
     </div>
   </div>
 </section>
 
+<!-- ===== Тайна ===== -->
+<section class="secret dark" aria-labelledby="h-secret">
+  <div class="vid">
+    <video id="vThemis" muted loop playsinline preload="none" poster="v/themis.webp" aria-hidden="true"><source src="v/themis.mp4" type="video/mp4"></video>
+  </div>
+  <div>
+    <p class="label"><span>Конфиденциально</span><i>04</i></p>
+    <h2 class="d" id="h-secret">Всё, что вы скажете, останется между&nbsp;нами</h2>
+    <p>Сведения, которые доверитель сообщает адвокату, защищены адвокатской тайной по закону. Адвокат не вправе их разглашать и не может быть допрошен о них в качестве свидетеля.</p>
+    <p>Поэтому на консультации можно говорить прямо: о слабых местах сделки, о долгах, о том, что пошло не так. От полноты картины зависит стратегия.</p>
+  </div>
+</section>
+
 <!-- ===== Контакты ===== -->
-<section class="contact sec" id="contact" aria-labelledby="h-contact">
-  <div class="bg" aria-hidden="true"><img src="img/city-1200.webp" srcset="img/city-1200.webp 1200w, img/city-2200.webp 2200w" sizes="100vw" alt="" width="1200" height="679" loading="lazy"></div>
-  <div class="wrap contact-grid">
-    <div class="rv">
-      <p class="eyebrow">Запись на консультацию</p>
-      <h2 class="h2" id="h-contact">Расскажите <em>о ситуации</em></h2>
-      <a class="big-tel" href="tel:+79282706011">+7 (928) 270-60-11</a>
-      <div class="channels">
-        <a class="btn btn-ghost" href="https://t.me/ArmineG_advokat" target="_blank" rel="noopener">
-          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.9 4.6 18.7 19.4c-.2 1-.9 1.3-1.8.8l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.3-5 9.2-8.3c.4-.4-.1-.6-.6-.2L6.2 13 1.3 11.5c-1-.3-1.1-1 .2-1.5l19-7.3c.9-.3 1.6.2 1.4 1.9z"/></svg>
-          Telegram</a>
-        <a class="btn btn-ghost" href="https://wa.me/79282706011" target="_blank" rel="noopener">
-          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.6.3a2.6 2.6 0 0 0-.8 1.9 4.5 4.5 0 0 0 1 2.4 10.3 10.3 0 0 0 4 3.5c1.5.6 2 .7 2.8.6.4-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.4-.2z"/></svg>
-          WhatsApp</a>
+<section class="contact dark" id="contact" aria-labelledby="h-contact">
+  <div class="bgv" aria-hidden="true"><video id="vCity" muted loop playsinline preload="none" poster="v/city.webp"><source src="v/city.mp4" type="video/mp4"></video></div>
+  <p class="label"><span>Запись на консультацию</span><i>05</i></p>
+  <a class="phone" href="tel:+79282706011" aria-label="Позвонить: +7 928 270-60-11"><span class="d" id="phone">+7 928 270-60-11</span></a>
+  <div class="c-grid">
+    <div>
+      <h2 id="h-contact">Расскажите о ситуации</h2>
+      <p class="lead">Позвоните, напишите в мессенджер или оставьте заявку. Предложим время встречи.</p>
+      <div class="chan">
+        <a class="btn btn-line" href="https://t.me/ArmineG_advokat" target="_blank" rel="noopener"><span>Telegram</span><svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 9h13M10 4l5 5-5 5"/></svg></a>
+        <a class="btn btn-line" href="https://wa.me/79282706011" target="_blank" rel="noopener"><span>WhatsApp</span><svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 9h13M10 4l5 5-5 5"/></svg></a>
       </div>
       <dl class="addr">
-        <dt>Города</dt><dd>Москва и Ростов-на-Дону</dd>
+        <dt>Города</dt><dd>Москва и <span class="nw">Ростов-на-Дону</span></dd>
         <dt>Почта</dt><dd><a href="mailto:mka.v.partner@mail.ru">mka.v.partner@mail.ru</a></dd>
         <dt>Telegram</dt><dd><a href="https://t.me/ArmineG_advokat" target="_blank" rel="noopener">@ArmineG_advokat</a></dd>
       </dl>
     </div>
-    <div class="form rv" id="formbox">
+    <div class="form" id="formbox">
       <form id="lead" novalidate>
         <h3>Заявка на консультацию</h3>
-        <p>Оставьте контакт, и мы предложим время встречи.</p>
+        <p>Заявка откроется в WhatsApp, останется нажать «Отправить».</p>
         <div class="field" id="f-name">
           <label for="name">Как к вам обращаться</label>
           <input id="name" name="name" autocomplete="name" placeholder="Имя" aria-describedby="e-name">
@@ -652,34 +529,27 @@ body.sheet-open{overflow:hidden}
         </div>
         <div class="field" id="f-reach">
           <label for="reach">Телефон или Telegram</label>
-          <input id="reach" name="reach" autocomplete="tel" inputmode="text" placeholder="+7 900 000-00-00 или @username" aria-describedby="e-reach">
+          <input id="reach" name="reach" autocomplete="tel" placeholder="+7 900 000-00-00 или @username" aria-describedby="e-reach">
           <p class="msg" id="e-reach">Укажите телефон или ник в Telegram, иначе мы не сможем ответить</p>
         </div>
-        <div class="field" id="f-topic">
+        <div class="field">
           <label for="topic">Вопрос касается</label>
-          <select id="topic" name="topic">
-            <option>Бизнеса</option>
-            <option>Личного дела</option>
-            <option>Уголовного дела</option>
-            <option>Пока не знаю</option>
-          </select>
+          <select id="topic" name="topic"><option>Бизнеса</option><option>Личного дела</option><option>Уголовного дела</option><option>Пока не знаю</option></select>
         </div>
         <div class="field">
           <label for="text">Коротко о ситуации <span class="opt">необязательно</span></label>
           <textarea id="text" name="text" placeholder="Например: партнёр хочет выйти из ООО и требует долю"></textarea>
         </div>
         <label class="consent" id="f-consent"><input type="checkbox" id="agree"> <span>Согласен на обработку персональных данных по <a href="https://xn--80adk5aihcn.xn--p1ai/privacypolicy" target="_blank" rel="noopener">политике конфиденциальности</a></span></label>
-        <button class="btn btn-brass" type="submit">Отправить заявку</button>
-        <p class="note">Заявка откроется в WhatsApp, останется нажать «Отправить»</p>
+        <button class="btn btn-ink" type="submit"><span>Отправить заявку</span><svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 9h13M10 4l5 5-5 5"/></svg></button>
       </form>
       <div class="done" role="status" aria-live="polite">
-        <div class="ok"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
         <h3 tabindex="-1" id="done-h">Заявка готова</h3>
         <p>Мы открыли WhatsApp с текстом заявки. Нажмите там «Отправить». Если окно не появилось, отправьте тот же текст в Telegram или позвоните.</p>
         <div class="row">
-          <a class="btn btn-brass" id="wa-again" href="https://wa.me/79282706011" target="_blank" rel="noopener">Открыть WhatsApp</a>
-          <a class="btn btn-ghost" id="copy" href="https://t.me/ArmineG_advokat" target="_blank" rel="noopener">Скопировать и открыть Telegram</a>
-          <button class="btn btn-ghost" type="button" id="again">Заполнить заново</button>
+          <a class="btn btn-ink" id="wa-again" href="https://wa.me/79282706011" target="_blank" rel="noopener"><span>Открыть WhatsApp</span></a>
+          <a class="btn btn-line" id="copy" href="https://t.me/ArmineG_advokat" target="_blank" rel="noopener"><span>Скопировать и открыть Telegram</span></a>
+          <button class="btn btn-line" type="button" id="again"><span>Заполнить заново</span></button>
         </div>
       </div>
     </div>
@@ -687,46 +557,32 @@ body.sheet-open{overflow:hidden}
 </section>
 </main>
 
-<footer>
-  <div class="wrap">
+<footer class="light">
+  <div class="f-top">
     <div>
-      <a class="logo" href="#" aria-label="Наверх"><img src="img/logo.svg" alt="Московская коллегия адвокатов «Ваш Партнёр»" width="966" height="245" loading="lazy"></a>
-      <p style="margin-top:18px">Руководитель коллегии Арминэ Арамовна Григорян</p>
+      <a class="logo" href="#" aria-label="Наверх"><img src="img/logo-ink.svg" alt="Московская коллегия адвокатов «Ваш Партнёр»" width="966" height="245" loading="lazy"></a>
+      <p style="margin-top:16px">Руководитель коллегии Арминэ Арамовна Григорян</p>
     </div>
-    <nav aria-label="Разделы в подвале">
-      <a href="#approach">Подход</a>
-      <a href="#practice">Практика</a>
-      <a href="#about">Об адвокате</a>
-      <a href="#contact">Контакты</a>
-    </nav>
-    <nav aria-label="Связь">
-      <a href="tel:+79282706011">+7 (928) 270-60-11</a>
-      <a href="mailto:mka.v.partner@mail.ru">mka.v.partner@mail.ru</a>
-      <a href="https://t.me/ArmineG_advokat" target="_blank" rel="noopener">Telegram @ArmineG_advokat</a>
-    </nav>
-    <div class="fine">
-      <p>© 2026 Московская коллегия адвокатов <span class="nw">«Ваш Партнёр»</span>, впартнер.рф</p>
-      <p><a href="https://xn--80adk5aihcn.xn--p1ai/privacypolicy" target="_blank" rel="noopener">Политика конфиденциальности</a> &nbsp; <button class="motion-btn" type="button" id="motionBtn">Включить анимацию</button></p>
-    </div>
+    <nav aria-label="Разделы в подвале"><a href="#practice">Практика</a><a href="#road">Путь дела</a><a href="#about">Об адвокате</a><a href="#contact">Контакты</a></nav>
+    <nav aria-label="Связь"><a href="tel:+79282706011">+7 (928) 270-60-11</a><a href="mailto:mka.v.partner@mail.ru">mka.v.partner@mail.ru</a><a href="https://t.me/ArmineG_advokat" target="_blank" rel="noopener">Telegram @ArmineG_advokat</a></nav>
+  </div>
+  <div class="f-mark-box" id="fmBox" aria-hidden="true"><span class="d f-mark" id="fm">Ваш партнёр</span></div>
+  <div class="fine">
+    <p>© 2026 Московская коллегия адвокатов <span class="nw">«Ваш Партнёр»</span>, впартнер.рф</p>
+    <p><a href="https://xn--80adk5aihcn.xn--p1ai/privacypolicy" target="_blank" rel="noopener">Политика конфиденциальности</a> &nbsp; <button class="mbtn" type="button" id="motionBtn">Включить анимацию</button></p>
   </div>
 </footer>
 
 <div class="dock" id="dock">
-  <a class="btn btn-ghost" href="tel:+79282706011">Позвонить</a>
-  <a class="btn btn-brass" href="#contact">Написать</a>
+  <a class="btn btn-line" href="tel:+79282706011"><span>Позвонить</span></a>
+  <a class="btn btn-bone" href="#contact"><span>Написать</span></a>
 </div>
 
 <div class="sheet-bg" id="sheetBg"></div>
 <div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-label="Меню" inert>
   <div class="grab" aria-hidden="true"></div>
-  <nav>
-    <a href="#approach">Подход</a>
-    <a href="#practice">Практика</a>
-    <a href="#about">Об адвокате</a>
-    <a href="#contact">Контакты</a>
-  </nav>
-  <a class="btn btn-brass" href="#contact">Записаться на консультацию</a>
-  <a class="tel2" href="tel:+79282706011">+7 (928) 270-60-11</a>
+  <nav><a href="#practice">Практика</a><a href="#road">Путь дела</a><a href="#about">Об адвокате</a><a href="#contact">Контакты</a></nav>
+  <a class="btn btn-ink" href="tel:+79282706011"><span>+7 928 270-60-11</span></a>
 </div>
 
 <script>
@@ -736,142 +592,129 @@ body.sheet-open{overflow:hidden}
   if (qs.get('motion') === '1') localStorage.setItem('motion', '1');
   if (qs.get('motion') === '0') localStorage.setItem('motion', '0');
   const pref = localStorage.getItem('motion');
-  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const motion = pref === '1' || (pref !== '0' && !reduce);
+  const motion = pref === '1' || (pref !== '0' && !matchMedia('(prefers-reduced-motion: reduce)').matches);
   root.classList.toggle('motion', motion);
+  const fine = matchMedia('(hover:hover) and (pointer:fine)').matches;
   const mBtn = document.getElementById('motionBtn');
   mBtn.textContent = motion ? 'Выключить анимацию' : 'Включить анимацию';
   mBtn.addEventListener('click', () => { localStorage.setItem('motion', motion ? '0' : '1'); location.reload(); });
 
-  /* шапка и нижняя панель */
-  const top = document.getElementById('top'), dock = document.getElementById('dock');
-  const hero = document.querySelector('.hero');
-  const contact = document.getElementById('contact');
-  let contactVisible = false;
-  new IntersectionObserver(e => { contactVisible = e[0].isIntersecting; onScroll(); }, {threshold: .05}).observe(contact);
+  /* фамилия по буквам: поднимаются волной */
+  const mast = document.getElementById('mast');
+  mast.innerHTML = [...'Григорян'].map((ch, i) => `<span class="ln"><span style="--i:${i + 1}">${ch}</span></span>`).join('');
 
-  /* появление заголовков */
+  /* слова во всю ширину */
+  function fit(el, box) {
+    el.style.fontSize = '100px';
+    const w = el.getBoundingClientRect().width;
+    el.style.fontSize = (100 * box.clientWidth / w * .995).toFixed(2) + 'px';
+  }
+  const mastWrap = document.getElementById('mastWrap'), phone = document.getElementById('phone'), fm = document.getElementById('fm');
+  function fitAll() { fit(mast, mastWrap); fit(phone, phone.parentElement); fit(fm, document.getElementById('fmBox')); }
+  fitAll();
+  document.fonts && document.fonts.ready.then(() => { fitAll(); sizeRoad(); req(); });
+  addEventListener('resize', () => { fitAll(); sizeRoad(); req(); });
+
+  /* манифест по словам */
+  const mt = document.getElementById('mtext');
+  mt.innerHTML = mt.innerHTML.split(' ').map(w => `<span class="w">${w}</span>`).join(' ');
+  const words = [...mt.querySelectorAll('.w')];
+
+  /* видео играют только на экране */
   if (motion) {
-    const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), {rootMargin: '0px 0px -12% 0px'});
-    document.querySelectorAll('.rv').forEach(el => io.observe(el));
+    const vio = new IntersectionObserver(es => es.forEach(e => {
+      const v = e.target;
+      if (e.isIntersecting) { if (v.preload !== 'auto') { v.preload = 'auto'; v.load(); } v.play().catch(() => {}); }
+      else v.pause();
+    }), {rootMargin: '300px 0px'});
+    ['vHall', 'vThemis', 'vCity'].forEach(id => vio.observe(document.getElementById(id)));
   }
 
-  /* лестница инстанций и параллакс зала */
-  const rungs = document.getElementById('rungs'), hallbg = document.getElementById('hallbg');
-  function onScroll() {
-    const y = scrollY, vh = innerHeight;
-    top.classList.toggle('scrolled', y > 24);
-    dock.classList.toggle('show', y > hero.offsetHeight * .7 && !contactVisible);
+  /* всё, что зависит от прокрутки и курсора */
+  const who = document.getElementById('who'), reel = document.getElementById('reel'), frame = document.getElementById('frame'), cap = document.getElementById('reelCap');
+  const road = document.getElementById('road'), track = document.getElementById('track'), bar = document.getElementById('bar');
+  const dock = document.getElementById('dock'), hero = document.querySelector('.hero'), contact = document.getElementById('contact');
+  let contactIn = false;
+  new IntersectionObserver(e => { contactIn = e[0].isIntersecting; req(); }, {threshold: .05}).observe(contact);
+  const clamp = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
+  const wide = () => innerWidth > 900;
+  let mx = 0, my = 0, cx = 0, cy = 0, queued = false;
+
+  function sizeRoad() { road.style.height = wide() ? (track.scrollWidth - innerWidth + innerHeight) + 'px' : ''; }
+  sizeRoad();
+
+  function req() { if (!queued) { queued = true; requestAnimationFrame(tick); } }
+  function tick() {
+    queued = false;
+    const vh = innerHeight, y = scrollY;
+    dock.classList.toggle('show', y > hero.offsetHeight * .6 && !contactIn);
+    const r = mt.getBoundingClientRect();
+    const k = Math.round(clamp((vh * .85 - r.top) / (r.height + vh * .3)) * words.length);
+    words.forEach((w, i) => w.classList.toggle('on', i < k));
     if (motion) {
-      const r = rungs.getBoundingClientRect();
-      const p = Math.min(1, Math.max(0, (vh * .75 - r.top) / r.height));
-      rungs.style.setProperty('--p', p.toFixed(3));
-      const hb = hallbg.parentElement.getBoundingClientRect();
-      if (hb.bottom > 0 && hb.top < vh) hallbg.style.transform = `translate3d(0,${((hb.top + hb.height / 2 - vh / 2) * -.06).toFixed(1)}px,0)`;
+      cx += (mx - cx) * .08; cy += (my - cy) * .08;
+      if (y < vh * 1.3) {
+        mastWrap.style.transform = `translate3d(${(-cx * 16).toFixed(2)}px, ${(y * .3).toFixed(1)}px, 0)`;
+        if (innerWidth > 760) who.style.transform = `translate3d(calc(-46% + ${(cx * 12).toFixed(2)}px), ${(y * .06 + cy * 6).toFixed(1)}px, 0)`;
+      }
+      const rr = reel.getBoundingClientRect();
+      const q = clamp(-rr.top / (rr.height - vh));
+      const g = clamp(q / .55), e = 1 - Math.pow(1 - g, 3);
+      frame.style.setProperty('--s', (.42 + .58 * e).toFixed(4));
+      frame.style.setProperty('--r', (28 * (1 - e)).toFixed(1) + 'px');
+      cap.style.setProperty('--o', clamp((q - .5) / .25).toFixed(3));
+      if (Math.abs(mx - cx) > .0005 || Math.abs(my - cy) > .0005) req();
+    }
+    if (wide()) {
+      const rd = road.getBoundingClientRect();
+      const pr = clamp(-rd.top / (rd.height - vh));
+      track.style.transform = `translate3d(${(-pr * (track.scrollWidth - innerWidth)).toFixed(1)}px,0,0)`;
+      bar.style.setProperty('--p', pr.toFixed(4));
     }
   }
-  let ticking = false;
-  addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(() => { onScroll(); ticking = false; }); } }, {passive: true});
-  addEventListener('resize', onScroll);
-  onScroll();
+  addEventListener('scroll', req, {passive: true});
+  if (fine && motion) addEventListener('pointermove', e => { mx = e.clientX / innerWidth - .5; my = e.clientY / innerHeight - .5; req(); }, {passive: true});
+  req();
 
-  /* портрет: наклон и блик за курсором */
-  const pc = document.getElementById('pcard'), pw = document.getElementById('portrait');
-  if (motion && matchMedia('(hover:hover) and (pointer:fine)').matches) {
-    pw.addEventListener('pointermove', e => {
-      const b = pw.getBoundingClientRect();
-      const x = (e.clientX - b.left) / b.width, yy = (e.clientY - b.top) / b.height;
-      pc.style.transform = `rotateY(${((x - .5) * 7).toFixed(2)}deg) rotateX(${((.5 - yy) * 5).toFixed(2)}deg)`;
-      pc.style.setProperty('--gx', (x * 100).toFixed(1) + '%');
-      pc.style.setProperty('--gy', (yy * 100).toFixed(1) + '%');
-    });
-    pw.addEventListener('pointerleave', () => { pc.style.transform = ''; });
-  }
-
-  /* весы: шаги и пружина */
-  const beam = document.getElementById('beam'), panL = document.getElementById('panL'), panR = document.getElementById('panR');
-  const scene = document.getElementById('scene');
-  const weights = [...document.querySelectorAll('.weight')];
-  const steps = [...document.querySelectorAll('.step')];
-  const target = {0: -13, 1: -13, 2: -8, 3: -3.5, 4: 0};
-  let ang = -13, vel = 0, goal = -13, raf = 0, last = 0;
-  function draw(a) {
-    const rad = a * Math.PI / 180, c = Math.cos(rad), s = Math.sin(rad);
-    beam.setAttribute('transform', `rotate(${a.toFixed(3)} 300 130)`);
-    panL.setAttribute('transform', `translate(${(300 - 210 * c).toFixed(2)} ${(130 - 210 * s).toFixed(2)})`);
-    panR.setAttribute('transform', `translate(${(300 + 210 * c).toFixed(2)} ${(130 + 210 * s).toFixed(2)})`);
-  }
-  function tick(t) {
-    const dt = Math.min(.032, (t - last) / 1000 || .016); last = t;
-    const k = 55, d = 6.5;
-    vel += (-k * (ang - goal) - d * vel) * dt;
-    ang += vel * dt;
-    draw(ang);
-    if (Math.abs(ang - goal) > .01 || Math.abs(vel) > .01) raf = requestAnimationFrame(tick);
-    else { ang = goal; draw(ang); raf = 0; }
-  }
-  function setStep(n) {
-    steps.forEach(s => s.classList.toggle('on', +s.dataset.step === n));
-    weights.forEach(w => w.classList.toggle('on', +w.dataset.w <= n - 1));
-    scene.classList.toggle('balanced', n === 4);
-    goal = target[n];
-    if (motion) { vel += (goal > ang ? 18 : -18); if (!raf) { last = performance.now(); raf = requestAnimationFrame(tick); } }
-    else { ang = goal; draw(ang); }
-  }
-  draw(ang);
-  let cur = 0;
-  const stepIO = new IntersectionObserver(es => {
-    es.forEach(e => { if (e.isIntersecting) { const n = +e.target.dataset.step; if (n !== cur) { cur = n; setStep(n); } } });
-  }, {rootMargin: '-45% 0px -45% 0px'});
-  steps.forEach(s => stepIO.observe(s));
-
-  /* вкладки практики */
-  const tabs = [...document.querySelectorAll('.tab')];
-  function selectTab(t, focus) {
-    tabs.forEach(x => {
-      const on = x === t;
-      x.setAttribute('aria-selected', on); x.tabIndex = on ? 0 : -1;
-      document.getElementById(x.getAttribute('aria-controls')).hidden = !on;
-    });
+  /* практика: вкладки, раскрытие, кадр за курсором */
+  const tabs = [...document.querySelectorAll('.switch [role=tab]')];
+  const peek = document.getElementById('peek'), pimg = peek.querySelector('img');
+  function sel(t, focus) {
+    tabs.forEach(x => { const on = x === t; x.setAttribute('aria-selected', on); x.tabIndex = on ? 0 : -1; document.getElementById(x.getAttribute('aria-controls')).hidden = !on; });
+    pimg.src = document.getElementById(t.getAttribute('aria-controls')).dataset.peek;
     if (focus) t.focus();
   }
   tabs.forEach((t, i) => {
-    t.addEventListener('click', () => selectTab(t));
-    t.addEventListener('keydown', e => {
-      const d = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
-      if (d) { e.preventDefault(); selectTab(tabs[(i + d + tabs.length) % tabs.length], true); }
-    });
+    t.addEventListener('click', () => sel(t));
+    t.addEventListener('keydown', e => { const d = ['ArrowRight', 'ArrowDown'].includes(e.key) ? 1 : ['ArrowLeft', 'ArrowUp'].includes(e.key) ? -1 : 0; if (d) { e.preventDefault(); sel(tabs[(i + d + tabs.length) % tabs.length], true); } });
   });
+  document.querySelectorAll('.rows button').forEach(b => b.addEventListener('click', () => b.setAttribute('aria-expanded', b.getAttribute('aria-expanded') !== 'true')));
+  if (fine && motion) {
+    let px = 0, py = 0, tx = 0, ty = 0, on = false, raf = 0;
+    const mv = () => { px += (tx - px) * .16; py += (ty - py) * .16; peek.style.transform = `translate3d(${px.toFixed(1)}px, ${py.toFixed(1)}px, 0) rotate(${((tx - px) * .02).toFixed(2)}deg)`; raf = (on || Math.abs(tx - px) > .5) ? requestAnimationFrame(mv) : 0; };
+    document.querySelectorAll('.rows').forEach(list => {
+      list.addEventListener('pointerenter', e => { on = true; px = tx = Math.min(e.clientX + 40, innerWidth - 320); py = ty = e.clientY - 190; peek.classList.add('on'); if (!raf) raf = requestAnimationFrame(mv); });
+      list.addEventListener('pointermove', e => { tx = Math.min(e.clientX + 40, innerWidth - 320); ty = e.clientY - 190; });
+      list.addEventListener('pointerleave', () => { on = false; peek.classList.remove('on'); });
+    });
+  }
 
-  /* меню-лист снизу; «Назад» закрывает */
+  /* меню-лист; «Назад» закрывает */
   const sheet = document.getElementById('sheet'), burger = document.getElementById('burger');
-  function openSheet() {
-    document.body.classList.add('sheet-open'); sheet.inert = false; burger.setAttribute('aria-expanded', 'true');
-    history.pushState({sheet: 1}, '');
-    setTimeout(() => sheet.querySelector('a').focus(), 60);
-  }
-  function closeSheet(fromPop) {
-    if (!document.body.classList.contains('sheet-open')) return;
-    document.body.classList.remove('sheet-open'); sheet.inert = true; burger.setAttribute('aria-expanded', 'false');
-    if (!fromPop && history.state && history.state.sheet) history.back();
-  }
+  function openSheet() { document.body.classList.add('sheet-open'); sheet.inert = false; burger.setAttribute('aria-expanded', 'true'); history.pushState({sheet: 1}, ''); setTimeout(() => sheet.querySelector('a').focus(), 60); }
+  function closeSheet(fromPop) { if (!document.body.classList.contains('sheet-open')) return; document.body.classList.remove('sheet-open'); sheet.inert = true; burger.setAttribute('aria-expanded', 'false'); if (!fromPop && history.state && history.state.sheet) history.back(); }
   burger.addEventListener('click', openSheet);
   document.getElementById('sheetBg').addEventListener('click', () => closeSheet());
   addEventListener('popstate', () => closeSheet(true));
   addEventListener('keydown', e => { if (e.key === 'Escape') closeSheet(); });
-  sheet.querySelectorAll('a[href^="#"]').forEach(a => a.addEventListener('click', e => {
-    e.preventDefault(); const id = a.getAttribute('href');
-    closeSheet();
-    setTimeout(() => document.querySelector(id).scrollIntoView({behavior: motion ? 'smooth' : 'auto'}), 80);
-  }));
+  sheet.querySelectorAll('nav a').forEach(a => a.addEventListener('click', e => { e.preventDefault(); const id = a.getAttribute('href'); closeSheet(); setTimeout(() => document.querySelector(id).scrollIntoView(), 80); }));
 
-  /* заявка: проверка полей и WhatsApp */
+  /* заявка */
   const form = document.getElementById('lead'), box = document.getElementById('formbox');
   let msg = '';
   form.addEventListener('submit', e => {
     e.preventDefault();
-    const name = form.name.value.trim(), cnt = form.reach.value.trim();
-    const bad = [];
+    const name = form.name.value.trim(), cnt = form.reach.value.trim(), bad = [];
     document.getElementById('f-name').classList.toggle('err', !name); if (!name) bad.push(form.name);
     const okC = /\d{6,}/.test(cnt.replace(/\D/g, '')) || /^@?[a-z0-9_]{4,}$/i.test(cnt);
     document.getElementById('f-reach').classList.toggle('err', !okC); if (!okC) bad.push(form.reach);
@@ -883,15 +726,12 @@ body.sheet-open{overflow:hidden}
     const url = 'https://wa.me/79282706011?text=' + encodeURIComponent(msg);
     document.getElementById('wa-again').href = url;
     window.open(url, '_blank', 'noopener');
-    box.classList.add('sent');
-    document.getElementById('done-h').focus();
+    box.classList.add('sent'); document.getElementById('done-h').focus();
   });
   ['name', 'reach'].forEach(n => form[n].addEventListener('input', () => { if (form[n].value.trim()) document.getElementById('f-' + n).classList.remove('err'); }));
   document.getElementById('agree').addEventListener('change', e => { if (e.target.checked) document.getElementById('f-consent').classList.remove('err'); });
   document.getElementById('again').addEventListener('click', () => { box.classList.remove('sent'); form.name.focus(); });
-  document.getElementById('copy').addEventListener('click', () => {
-    if (navigator.clipboard) navigator.clipboard.writeText(msg).catch(() => {});
-  });
+  document.getElementById('copy').addEventListener('click', () => { if (navigator.clipboard) navigator.clipboard.writeText(msg).catch(() => {}); });
 })();
 </script>
 </body>
