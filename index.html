@@ -160,9 +160,6 @@ p{text-wrap:pretty}
 .courts{margin-top:46px; display:grid; grid-template-columns:1fr 1fr; gap:40px; align-items:start}
 .courts b{font-family:var(--disp); font-stretch:75%; font-weight:800; font-size:clamp(26px, 2.6vw, 40px); line-height:1.02; display:block}
 .courts p{font-size:18px; color:var(--mute)}
-.peek{position:fixed; left:0; top:0; z-index:30; width:300px; aspect-ratio:4/5; pointer-events:none; overflow:hidden; border-radius:4px; opacity:0; transform:translate3d(-999px,0,0); transition:opacity .35s}
-.peek.on{opacity:1}
-.peek img{width:100%; height:100%; object-fit:cover}
 
 /* ---------- путь дела: горизонтальный проезд ---------- */
 .dark{background:var(--night); color:var(--text-d)}
@@ -408,7 +405,7 @@ body.sheet-open{overflow:hidden}
     </div>
   </div>
 
-  <ol class="rows" id="r1" role="tabpanel" aria-labelledby="t1" data-peek="img/bw-desk-1000.webp">
+  <ol class="rows" id="r1" role="tabpanel" aria-labelledby="t1">
     <li><button aria-expanded="false"><span class="n">01</span><span class="t">Корпоративное право</span><span class="pl"></span></button><div class="body"><div><p>Регистрация компаний, сделки с долями, споры между участниками, защита активов.</p></div></div></li>
     <li><button aria-expanded="false"><span class="n">02</span><span class="t">Договоры и арбитражные споры</span><span class="pl"></span></button><div class="body"><div><p>Поставка, подряд, аренда, лизинг. Взыскание задолженности, неустойки и убытков.</p></div></div></li>
     <li><button aria-expanded="false"><span class="n">03</span><span class="t">Налоговое и таможенное право</span><span class="pl"></span></button><div class="body"><div><p>Сопровождение проверок, возражения на акты, оспаривание доначислений и штрафов.</p></div></div></li>
@@ -418,7 +415,7 @@ body.sheet-open{overflow:hidden}
     <li><button aria-expanded="false"><span class="n">07</span><span class="t">Медиаправо и цифровой бизнес</span><span class="pl"></span></button><div class="body"><div><p>Маркировка рекламы, персональные данные, проверка сайтов, защита деловой репутации.</p></div></div></li>
     <li><button aria-expanded="false"><span class="n">08</span><span class="t">Сопровождение бизнеса</span><span class="pl"></span></button><div class="body"><div><p>Кадровые вопросы, лицензирование, экологические требования, проверки.</p></div></div></li>
   </ol>
-  <ol class="rows" id="r2" role="tabpanel" aria-labelledby="t2" data-peek="img/bw-talks-1000.webp" hidden>
+  <ol class="rows" id="r2" role="tabpanel" aria-labelledby="t2" hidden>
     <li><button aria-expanded="false"><span class="n">01</span><span class="t">Семья и дети</span><span class="pl"></span></button><div class="body"><div><p>Развод, алименты, раздел имущества, брачный договор, споры о детях.</p></div></div></li>
     <li><button aria-expanded="false"><span class="n">02</span><span class="t">Наследство</span><span class="pl"></span></button><div class="body"><div><p>Принятие наследства, восстановление срока, оспаривание завещания, раздел имущества.</p></div></div></li>
     <li><button aria-expanded="false"><span class="n">03</span><span class="t">Жильё и земля</span><span class="pl"></span></button><div class="body"><div><p>Проверка сделок, споры с застройщиками, выселение, определение границ участка.</p></div></div></li>
@@ -428,7 +425,7 @@ body.sheet-open{overflow:hidden}
     <li><button aria-expanded="false"><span class="n">07</span><span class="t">Административные и миграционные дела</span><span class="pl"></span></button><div class="body"><div><p>Обжалование штрафов, решений о выдворении и запрете на въезд, споры с органами власти.</p></div></div></li>
     <li><button aria-expanded="false"><span class="n">08</span><span class="t">Военное и медицинское право</span><span class="pl"></span></button><div class="body"><div><p>Защита прав военнослужащих и их семей. Споры о качестве лечения и вреде здоровью.</p></div></div></li>
   </ol>
-  <ol class="rows" id="r3" role="tabpanel" aria-labelledby="t3" data-peek="img/bw-hall-1000.webp" hidden>
+  <ol class="rows" id="r3" role="tabpanel" aria-labelledby="t3" hidden>
     <li><button aria-expanded="false"><span class="n">01</span><span class="t">Задержание, обыск, допрос</span><span class="pl"></span></button><div class="body"><div><p>Помощь в первые часы, когда ошибка обходится дороже всего.</p></div></div></li>
     <li><button aria-expanded="false"><span class="n">02</span><span class="t">Следствие и суд</span><span class="pl"></span></button><div class="body"><div><p>Защита на предварительном следствии и в суде, в том числе по экономическим делам.</p></div></div></li>
     <li><button aria-expanded="false"><span class="n">03</span><span class="t">Защита руководителей и собственников</span><span class="pl"></span></button><div class="body"><div><p>Уголовно-правовая защита по делам экономической направленности, сохранение активов и репутации.</p></div></div></li>
@@ -439,7 +436,6 @@ body.sheet-open{overflow:hidden}
     <b>Ведение дел в судах всех инстанций, включая Верховный Суд РФ</b>
     <p>Обжалование судебных актов и сопровождение исполнительного производства, пока решение не исполнено.</p>
   </div>
-  <div class="peek" id="peek" aria-hidden="true"><img src="img/bw-desk-1000.webp" alt="" width="1000" height="664" loading="lazy"></div>
 </section>
 
 <!-- ===== Путь дела ===== -->
@@ -701,10 +697,8 @@ body.sheet-open{overflow:hidden}
 
   /* практика: вкладки, раскрытие, кадр за курсором */
   const tabs = [...document.querySelectorAll('.switch [role=tab]')];
-  const peek = document.getElementById('peek'), pimg = peek.querySelector('img');
   function sel(t, focus) {
     tabs.forEach(x => { const on = x === t; x.setAttribute('aria-selected', on); x.tabIndex = on ? 0 : -1; document.getElementById(x.getAttribute('aria-controls')).hidden = !on; });
-    pimg.src = document.getElementById(t.getAttribute('aria-controls')).dataset.peek;
     if (focus) t.focus();
   }
   tabs.forEach((t, i) => {
@@ -712,16 +706,6 @@ body.sheet-open{overflow:hidden}
     t.addEventListener('keydown', e => { const d = ['ArrowRight', 'ArrowDown'].includes(e.key) ? 1 : ['ArrowLeft', 'ArrowUp'].includes(e.key) ? -1 : 0; if (d) { e.preventDefault(); sel(tabs[(i + d + tabs.length) % tabs.length], true); } });
   });
   document.querySelectorAll('.rows button').forEach(b => b.addEventListener('click', () => b.setAttribute('aria-expanded', b.getAttribute('aria-expanded') !== 'true')));
-  if (fine && motion) {
-    let px = 0, py = 0, tx = 0, ty = 0, on = false, raf = 0;
-    const mv = () => { px += (tx - px) * .16; py += (ty - py) * .16; peek.style.transform = `translate3d(${px.toFixed(1)}px, ${py.toFixed(1)}px, 0) rotate(${((tx - px) * .02).toFixed(2)}deg)`; raf = (on || Math.abs(tx - px) > .5) ? requestAnimationFrame(mv) : 0; };
-    document.querySelectorAll('.rows').forEach(list => {
-      list.addEventListener('pointerenter', e => { on = true; px = tx = Math.min(e.clientX + 40, innerWidth - 320); py = ty = e.clientY - 190; peek.classList.add('on'); if (!raf) raf = requestAnimationFrame(mv); });
-      list.addEventListener('pointermove', e => { tx = Math.min(e.clientX + 40, innerWidth - 320); ty = e.clientY - 190; });
-      list.addEventListener('pointerleave', () => { on = false; peek.classList.remove('on'); });
-    });
-  }
-
   /* меню-лист; «Назад» закрывает */
   const sheet = document.getElementById('sheet'), burger = document.getElementById('burger');
   function openSheet() { document.body.classList.add('sheet-open'); sheet.inert = false; burger.setAttribute('aria-expanded', 'true'); history.pushState({sheet: 1}, ''); setTimeout(() => sheet.querySelector('a').focus(), 60); }
