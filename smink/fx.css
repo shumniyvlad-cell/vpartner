@@ -13,13 +13,17 @@ html.fx .fx-hdr-shadow{box-shadow:0 1px 0 rgba(19,29,51,.10)}
 .fx-progress{position:fixed;left:0;top:0;height:2px;width:100%;background:#131D33;transform-origin:0 50%;transform:scaleX(0);z-index:9999;pointer-events:none}
 
 /* заголовки по буквам и словам */
-.fx-split .fx-w{display:inline-block;overflow:hidden;vertical-align:top;padding:0 .02em .16em;margin:0 -.02em -.16em}
-.fx-split .fx-c{display:inline-block;transform:translate3d(0,110%,0);transition:transform 1.15s cubic-bezier(.2,.75,0,1);transition-delay:calc(var(--i)*var(--st,45ms) + var(--d0,0ms))}
-.fx-split.fx-in .fx-c{transform:none}
+/* Smink даёт span внутри .w-s-text all:inherit (display:block) и сбрасывает размер шрифта: возвращаем строку */
+html.fx .w-s-text .fx-w,html.fx .w-s-text .fx-c,html.fx .w-s-text .fx-r{all:unset;font:inherit;color:inherit;letter-spacing:inherit;text-transform:inherit;font-feature-settings:inherit;white-space:inherit}
+html.fx .w-s-text .fx-w,html.fx .w-s-text .fx-c{display:inline-block}
+html.fx .w-s-text .fx-r{display:inline}
+html.fx .fx-split .w-s-text .fx-w,html.fx .fx-split .fx-w{display:inline-block;overflow:hidden;vertical-align:top;padding:0 .02em .16em;margin:0 -.02em -.16em}
+html.fx .fx-split .w-s-text .fx-c,html.fx .fx-split .fx-c{display:inline-block;transform:translate3d(0,110%,0);transition:transform 1.15s cubic-bezier(.2,.75,0,1);transition-delay:calc(var(--i)*var(--st,45ms) + var(--d0,0ms))}
+html.fx .fx-split.fx-in .w-s-text .fx-c,html.fx .fx-split.fx-in .fx-c{transform:none}
 
 /* чтение цитаты по прокрутке */
-.fx-read .fx-r{opacity:.16;transition:opacity .5s ease}
-.fx-read .fx-r.on{opacity:1}
+html.fx .fx-read .w-s-text .fx-r,html.fx .fx-read .fx-r{opacity:.16;transition:opacity .5s ease}
+html.fx .fx-read .w-s-text .fx-r.on,html.fx .fx-read .fx-r.on{opacity:1}
 
 /* каскад пунктов */
 .fx-stag{opacity:0;transform:translate3d(0,18px,0);transition:opacity .8s ease,transform .9s cubic-bezier(.2,.75,0,1);transition-delay:calc(var(--i)*70ms)}
