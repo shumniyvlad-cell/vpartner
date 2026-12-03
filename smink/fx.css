@@ -5,17 +5,19 @@ html.fx-force .animate__animated.animate__slower{animation-duration:calc(var(--a
 html.fx-force .animate__animated.animate__fast{animation-duration:calc(var(--animate-duration,1s)*.8)!important}
 
 /* шапка: липкая, прячется при прокрутке вниз */
-html.fx .g-457,html.fx .g-558{position:sticky;top:0;z-index:60;background:rgba(233,230,224,.84);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);transition:transform .5s cubic-bezier(.2,.7,0,1),box-shadow .4s}
+html.fx .g-457,html.fx .g-558{position:sticky;top:0;z-index:60;background:rgba(39,6,8,.88);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);transition:transform .5s cubic-bezier(.2,.7,0,1),box-shadow .4s}
 html.fx .fx-hdr-hide{transform:translateY(-100%)}
-html.fx .fx-hdr-shadow{box-shadow:0 1px 0 rgba(19,29,51,.10)}
+html.fx .fx-hdr-shadow{box-shadow:0 1px 0 rgba(245,245,237,.10)}
 
 /* полоса прогресса */
-.fx-progress{position:fixed;left:0;top:0;height:2px;width:100%;background:#131D33;transform-origin:0 50%;transform:scaleX(0);z-index:9999;pointer-events:none}
+.fx-progress{position:fixed;left:0;top:0;height:2px;width:100%;background:#934242;transform-origin:0 50%;transform:scaleX(0);z-index:9999;pointer-events:none}
 
 /* заголовки по буквам и словам */
 /* Smink даёт span внутри .w-s-text all:inherit (display:block) и сбрасывает размер шрифта: возвращаем строку */
 html.fx .w-s-text .fx-w,html.fx .w-s-text .fx-c,html.fx .w-s-text .fx-r{all:unset;font:inherit;color:inherit;letter-spacing:inherit;text-transform:inherit;font-feature-settings:inherit;white-space:inherit}
 html.fx .w-s-text .fx-w,html.fx .w-s-text .fx-c{display:inline-block}
+html.fx .w-s-text .fx-w{white-space:nowrap}
+html.fx .w-s-text i .fx-c{font-style:italic}
 html.fx .w-s-text .fx-r{display:inline}
 html.fx .fx-split .w-s-text .fx-w,html.fx .fx-split .fx-w{display:inline-block;overflow:hidden;vertical-align:top;padding:0 .02em .16em;margin:0 -.02em -.16em}
 html.fx .fx-split .w-s-text .fx-c,html.fx .fx-split .fx-c{display:inline-block;transform:translate3d(0,110%,0);transition:transform 1.15s cubic-bezier(.2,.75,0,1);transition-delay:calc(var(--i)*var(--st,45ms) + var(--d0,0ms))}
@@ -32,13 +34,13 @@ html.fx .fx-read .w-s-text .fx-r.on,html.fx .fx-read .fx-r.on{opacity:1}
 /* свет в тёмных секциях */
 .fx-lit{position:relative;overflow:hidden;isolation:isolate}
 .fx-glow{position:absolute;inset:-35%;pointer-events:none;z-index:-1;
-  background:radial-gradient(closest-side at 28% 38%,rgba(118,142,204,.30),transparent 72%),radial-gradient(closest-side at 74% 68%,rgba(233,230,224,.10),transparent 72%);
+  background:radial-gradient(closest-side at 28% 38%,rgba(168,80,80,.34),transparent 72%),radial-gradient(closest-side at 74% 68%,rgba(233,230,224,.10),transparent 72%);
   animation:fxdrift 24s ease-in-out infinite alternate}
 @keyframes fxdrift{0%{transform:translate3d(-6%,-4%,0) rotate(0deg)}50%{transform:translate3d(5%,3%,0) rotate(8deg)}100%{transform:translate3d(-2%,6%,0) rotate(-6deg)}}
 
 /* свет за курсором на первом экране */
 .fx-spot{position:absolute;left:0;top:0;width:720px;height:720px;margin:-360px 0 0 -360px;border-radius:50%;pointer-events:none;z-index:-1;
-  background:radial-gradient(closest-side,rgba(255,255,255,.75),rgba(255,255,255,0));will-change:transform}
+  background:radial-gradient(closest-side,rgba(168,80,80,.30),rgba(168,80,80,0));will-change:transform}
 
 /* параллакс фото */
 html.fx .g-464,html.fx .g-565,html.fx .g-529,html.fx .g-622{overflow:hidden}
@@ -54,3 +56,44 @@ html.fx .g-464,html.fx .g-565,html.fx .g-529,html.fx .g-622{overflow:hidden}
 /* магнитные кнопки */
 .fx-mag{transition:transform .5s cubic-bezier(.2,.75,0,1)}
 .fx-mag.fx-hot{transition:transform .15s linear}
+
+/* ---------- M&P: винная гамма ---------- */
+/* точка перед подписью раздела */
+.w-839 .w-s-text::before,.w-855 .w-s-text::before,.w-901 .w-s-text::before,.w-923 .w-s-text::before,.w-942 .w-s-text::before,.w-946 .w-s-text::before,
+.w-981 .w-s-text::before,.w-997 .w-s-text::before,.w-1042 .w-s-text::before,.w-1064 .w-s-text::before,.w-1083 .w-s-text::before,.w-1087 .w-s-text::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:#B35A5A;margin-right:10px;vertical-align:middle;position:relative;top:-1px}
+
+/* первый экран: Фемида уходит в фон, узор из лепестков */
+html.fx .g-460,html.fx .g-561{position:relative;isolation:isolate}
+.g-460::after,.g-561::after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;opacity:.07;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160' viewBox='0 0 160 160'%3E%3Cg fill='none' stroke='%23F5F5ED' stroke-width='1'%3E%3Cpath d='M80 0a40 40 0 0 1 0 80a40 40 0 0 1 0-80zM80 80a40 40 0 0 1 0 80a40 40 0 0 1 0-80zM0 80a40 40 0 0 1 80 0a40 40 0 0 1-80 0zM80 80a40 40 0 0 1 80 0a40 40 0 0 1-80 0z'/%3E%3C/g%3E%3C/svg%3E");
+  background-size:160px 160px;-webkit-mask-image:linear-gradient(90deg,transparent 20%,#000 75%);mask-image:linear-gradient(90deg,transparent 20%,#000 75%)}
+.w-830 img,.w-979 img{-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 28%);mask-image:linear-gradient(90deg,transparent 0,#000 28%)}
+
+/* курсивные акценты в заголовках */
+/* Smink: i{display:inline-block;font-size:0} под иконки — возвращаем курсив */
+.w-s-text i,html.fx .w-s-text i{display:inline;font-size:inherit;font-family:inherit;font-weight:400;font-style:italic;color:inherit;letter-spacing:inherit;line-height:inherit;white-space:inherit}
+
+/* фото раскрываются шторкой */
+/* клип на детях: IntersectionObserver не видит элемент, срезанный своим же clip-path */
+html.fx .fx-reveal>*{clip-path:inset(0 0 100% 0);transition:clip-path 1.6s cubic-bezier(.7,0,.2,1)}
+html.fx .fx-reveal.fx-in>*{clip-path:inset(0 0 0 0)}
+
+/* фоновые кадры тёмных полос */
+html.fx .g-487,html.fx .g-580{background:linear-gradient(90deg,rgba(39,6,8,.97) 35%,rgba(39,6,8,.62)),url(https://fbgjguj3336.smink.ru/files_dynamic/client/userfls/images/eb57fbd1e2/1/c15d5d/201_mcp_c74408bc801b9b9ab0a6822ef00bfeca.jpg) center calc(50% + var(--by,0px))/cover no-repeat!important}
+html.fx .g-540,html.fx .g-633{background:linear-gradient(90deg,rgba(26,2,4,.96) 40%,rgba(26,2,4,.7)),url(https://fbgjguj3336.smink.ru/files_dynamic/client/userfls/images/eb57fbd1e2/1/3421e0/200_mcp_8f47b3495b9de68337632ab106db1dd1.jpg) center calc(50% + var(--by,0px))/cover no-repeat!important}
+
+/* путь дела: карточки ложатся стопкой, как «history» у M&P */
+html.fx .g-613,html.fx .g-520{display:flex!important;flex-direction:column!important;flex-wrap:nowrap!important;gap:14px!important}
+html.fx .g-613>.g,html.fx .g-520>.g{width:100%!important;max-width:none!important;flex:none!important;position:sticky!important;display:grid!important;align-items:start;box-shadow:0 -18px 40px rgba(10,0,1,.35)}
+html.fx .g-613>.g{grid-template-columns:minmax(220px,32%) 1fr;column-gap:48px;min-height:250px;padding:44px 56px!important}
+html.fx .g-520>.g{grid-template-columns:76px 1fr;column-gap:16px;min-height:200px;padding:26px 22px!important}
+html.fx .g-613>.g>.w:first-child,html.fx .g-520>.g>.w:first-child{grid-row:1/3;grid-column:1}
+html.fx .g-613>.g>.w:not(:first-child),html.fx .g-520>.g>.w:not(:first-child){grid-column:2}
+html.fx .g-613>.g>.w:first-child .w-s-text{font-size:104px!important;line-height:.9!important;letter-spacing:-4px!important}
+html.fx .g-520>.g>.w:first-child .w-s-text{font-size:44px!important;line-height:.95!important;letter-spacing:-1.5px!important}
+html.fx .g-614{top:96px}html.fx .g-615{top:118px}html.fx .g-616{top:140px}html.fx .g-617{top:162px}html.fx .g-618{top:184px}html.fx .g-619{top:206px}
+html.fx .g-521{top:76px}html.fx .g-522{top:90px}html.fx .g-523{top:104px}html.fx .g-524{top:118px}html.fx .g-525{top:132px}html.fx .g-526{top:146px}
+
+/* акцент курсивом на первом экране — тёплая роза */
+html .w-825 .w-s-text i,html .w-974 .w-s-text i{color:#e0aaa0}
+html.fx .fx-split .w-s-text i .fx-w{padding-right:.14em;margin-right:-.08em}
