@@ -10,10 +10,12 @@
 <meta property="og:title" content="Арминэ Григорян. Адвокат">
 <meta property="og:image" content="img/portrait-700.webp">
 <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
-<link rel="preload" href="fonts2/nsd-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<script>(function(){var f=new URLSearchParams(location.search).get('font');if(['raleway','manrope','old'].indexOf(f)<0)f='cormorant';document.documentElement.classList.add('f-'+f)})()</script>
+<link rel="preload" href="fonts2/cormorant-normal-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="img/cut-1200.webp" as="image" media="(min-width: 761px)">
 <link rel="preload" href="img/cut-720.webp" as="image" media="(max-width: 760px)">
 <link rel="stylesheet" href="fonts2/fonts.css">
+<link rel="stylesheet" href="fonts2/fonts-alt.css">
 <style>
 :root{
   --bone:#E9E6E0; --paper:#F3F1EC; --ink:#131D33; --night:#0E1628;
@@ -323,6 +325,30 @@ body.sheet-open{overflow:hidden}
   .dock.show{transform:none}
   .dock .btn{min-height:48px; font-size:16px; padding:0 12px}
   footer{padding-bottom:calc(110px + env(safe-area-inset-bottom))}
+}
+
+/* Шрифт: по умолчанию Cormorant; ?font=raleway | manrope | old (прежний узкий гротеск) */
+html.f-cormorant{--disp:'Cormorant', Georgia, serif}
+html.f-cormorant :is(.d, .hero-l h1, .mtext, .ticker li, .switch button, .rows .t, .courts b, .road-head h2, .stage h3, .quote, .c-grid h2, .form h3, .sheet nav a){font-weight:600; font-stretch:normal; letter-spacing:0}
+html.f-cormorant .d{font-weight:600; line-height:.9; letter-spacing:.005em}
+html.f-cormorant .mtext, html.f-cormorant .quote{font-weight:500; line-height:1.04}
+html.f-cormorant :is(.label, .btn, .top nav a, .top .tel, .top .cta, .rows .n, .about figcaption, .reg .k, .addr dt, .field label){font-family:var(--sans); font-stretch:normal; font-weight:600; letter-spacing:.01em}
+html.f-raleway{--disp:'Raleway', var(--sans)}
+html.f-raleway :is(.d, .hero-l h1, .mtext, .ticker li, .switch button, .rows .t, .courts b, .road-head h2, .stage h3, .quote, .c-grid h2, .form h3, .sheet nav a){font-weight:700; font-stretch:normal; letter-spacing:-.01em}
+html.f-raleway .d{font-weight:800; line-height:.88}
+html.f-raleway .mtext, html.f-raleway .quote{font-weight:600}
+html.f-raleway :is(.label, .btn, .top nav a, .top .tel, .top .cta, .rows .n, .about figcaption, .reg .k, .addr dt, .field label){font-stretch:normal; font-weight:600}
+html.f-manrope{--disp:'Manrope', var(--sans)}
+html.f-manrope :is(.d, .hero-l h1, .mtext, .ticker li, .switch button, .rows .t, .courts b, .road-head h2, .stage h3, .quote, .c-grid h2, .form h3, .sheet nav a){font-weight:700; font-stretch:normal; letter-spacing:-.02em}
+html.f-manrope .d{font-weight:800; line-height:.88}
+html.f-manrope .mtext, html.f-manrope .quote{font-weight:600}
+html.f-manrope :is(.label, .btn, .top nav a, .top .tel, .top .cta, .rows .n, .about figcaption, .reg .k, .addr dt, .field label){font-stretch:normal; font-weight:600}
+html:not(.f-old) .secret h2{font-size:clamp(40px, 5.2vw, 90px)}
+html:not(.f-old) .p-head h2{font-size:clamp(56px, 10.5vw, 190px)}
+html:not(.f-old) .fact b{font-size:clamp(44px, 5.6vw, 96px)}
+@media (max-width:760px){
+  html:not(.f-old) .secret h2{font-size:clamp(32px, 9vw, 64px)}
+  html:not(.f-old) .fact b{font-size:clamp(34px, 10vw, 56px)}
 }
 </style>
 </head>
