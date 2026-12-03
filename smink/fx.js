@@ -4,6 +4,7 @@
   var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
   if (reduce && !force) return;
   var H = document.documentElement;
+  if (!document.querySelector('link[data-fx]')) { var L = document.createElement('link'); L.rel = 'stylesheet'; L.setAttribute('data-fx', '1'); L.href = 'https://shumniyvlad-cell.github.io/vpartner/smink/fx.css?v=2'; document.head.appendChild(L); }
   H.classList.add('fx'); if (force) H.classList.add('fx-force');
 
   function run() {
