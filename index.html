@@ -8,7 +8,7 @@
 <meta name="robots" content="noindex, nofollow">
 <meta name="theme-color" content="#E9E6E0">
 <meta property="og:title" content="Арминэ Григорян. Адвокат">
-<meta property="og:image" content="img/bw-portrait-700.webp">
+<meta property="og:image" content="img/portrait-700.webp">
 <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="fonts2/nsd-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="img/cut-1200.webp" as="image" media="(min-width: 761px)">
@@ -305,7 +305,10 @@ body.sheet-open{overflow:hidden}
   .first{font-size:15vw}
   .hero-l{position:relative; left:auto; top:auto; padding:28px var(--pad) 44px; max-width:none}
   #mcta{display:flex; margin-top:24px; width:100%}
-  .reel{height:170vh}
+  .reel{height:auto}
+  .reel .stick{position:relative; height:86svh}
+  .motion .frame{transform:none; border-radius:0}
+  .motion .reel-cap{opacity:1; transform:none}
   .rows button{grid-template-columns:40px 1fr 24px; padding:20px 2px; gap:10px}
   .rows .body p{padding:0 2px 26px 50px; font-size:17px}
   .switch{flex-direction:row; flex-wrap:wrap; gap:0 18px}
@@ -461,7 +464,7 @@ body.sheet-open{overflow:hidden}
 <section class="about" id="about" aria-labelledby="h-about">
   <div class="about-grid">
     <figure>
-      <img src="img/bw-portrait-1200.webp" srcset="img/bw-portrait-700.webp 700w, img/bw-portrait-1200.webp 1200w" sizes="(max-width:900px) 92vw, 42vw" alt="Арминэ Григорян, портрет" width="1200" height="1795" loading="lazy">
+      <img src="img/portrait-1200.webp" srcset="img/portrait-700.webp 700w, img/portrait-1200.webp 1200w" sizes="(max-width:900px) 92vw, 42vw" alt="Арминэ Григорян, портрет" width="1200" height="1795" loading="lazy">
       <figcaption><span>Арминэ Арамовна Григорян</span><span>Москва</span></figcaption>
     </figure>
     <div>
@@ -669,11 +672,12 @@ body.sheet-open{overflow:hidden}
     const r = mt.getBoundingClientRect();
     const k = Math.round(clamp((vh * .85 - r.top) / (r.height + vh * .3)) * words.length);
     words.forEach((w, i) => w.classList.toggle('on', i < k));
+    const mob = innerWidth <= 760;
     if (motion) {
       cx += (mx - cx) * .08; cy += (my - cy) * .08;
       if (y < vh * 1.3) {
-        mastWrap.style.transform = `translate3d(${(-cx * 16).toFixed(2)}px, ${(y * .3).toFixed(1)}px, 0)`;
-        if (innerWidth > 760) who.style.transform = `translate3d(calc(-46% + ${(cx * 12).toFixed(2)}px), ${(y * .06 + cy * 6).toFixed(1)}px, 0)`;
+        mastWrap.style.transform = mob ? '' : `translate3d(${(-cx * 16).toFixed(2)}px, ${(y * .3).toFixed(1)}px, 0)`;
+        if (!mob) who.style.transform = `translate3d(calc(-46% + ${(cx * 12).toFixed(2)}px), ${(y * .06 + cy * 6).toFixed(1)}px, 0)`;
       }
       const rr = reel.getBoundingClientRect();
       const q = clamp(-rr.top / (rr.height - vh));
