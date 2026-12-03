@@ -1,0 +1,52 @@
+/* Движение для Smink-версии сайта Григорян. Работает при html.fx (ставит fx.js). */
+html.fx-force .animate__animated{animation-duration:var(--animate-duration,1s)!important}
+html.fx-force .animate__animated.animate__slow{animation-duration:calc(var(--animate-duration,1s)*2)!important}
+html.fx-force .animate__animated.animate__slower{animation-duration:calc(var(--animate-duration,1s)*3)!important}
+html.fx-force .animate__animated.animate__fast{animation-duration:calc(var(--animate-duration,1s)*.8)!important}
+
+/* шапка: липкая, прячется при прокрутке вниз */
+html.fx .g-457,html.fx .g-558{position:sticky;top:0;z-index:60;background:rgba(233,230,224,.84);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);transition:transform .5s cubic-bezier(.2,.7,0,1),box-shadow .4s}
+html.fx .fx-hdr-hide{transform:translateY(-100%)}
+html.fx .fx-hdr-shadow{box-shadow:0 1px 0 rgba(19,29,51,.10)}
+
+/* полоса прогресса */
+.fx-progress{position:fixed;left:0;top:0;height:2px;width:100%;background:#131D33;transform-origin:0 50%;transform:scaleX(0);z-index:9999;pointer-events:none}
+
+/* заголовки по буквам и словам */
+.fx-split .fx-w{display:inline-block;overflow:hidden;vertical-align:top;padding:0 .02em .16em;margin:0 -.02em -.16em}
+.fx-split .fx-c{display:inline-block;transform:translate3d(0,110%,0);transition:transform 1.15s cubic-bezier(.2,.75,0,1);transition-delay:calc(var(--i)*var(--st,45ms) + var(--d0,0ms))}
+.fx-split.fx-in .fx-c{transform:none}
+
+/* чтение цитаты по прокрутке */
+.fx-read .fx-r{opacity:.16;transition:opacity .5s ease}
+.fx-read .fx-r.on{opacity:1}
+
+/* каскад пунктов */
+.fx-stag{opacity:0;transform:translate3d(0,18px,0);transition:opacity .8s ease,transform .9s cubic-bezier(.2,.75,0,1);transition-delay:calc(var(--i)*70ms)}
+.fx-stag.fx-in{opacity:1;transform:none}
+
+/* свет в тёмных секциях */
+.fx-lit{position:relative;overflow:hidden;isolation:isolate}
+.fx-glow{position:absolute;inset:-35%;pointer-events:none;z-index:-1;
+  background:radial-gradient(closest-side at 28% 38%,rgba(118,142,204,.30),transparent 72%),radial-gradient(closest-side at 74% 68%,rgba(233,230,224,.10),transparent 72%);
+  animation:fxdrift 24s ease-in-out infinite alternate}
+@keyframes fxdrift{0%{transform:translate3d(-6%,-4%,0) rotate(0deg)}50%{transform:translate3d(5%,3%,0) rotate(8deg)}100%{transform:translate3d(-2%,6%,0) rotate(-6deg)}}
+
+/* свет за курсором на первом экране */
+.fx-spot{position:absolute;left:0;top:0;width:720px;height:720px;margin:-360px 0 0 -360px;border-radius:50%;pointer-events:none;z-index:-1;
+  background:radial-gradient(closest-side,rgba(255,255,255,.75),rgba(255,255,255,0));will-change:transform}
+
+/* параллакс фото */
+html.fx .g-464,html.fx .g-565,html.fx .g-529,html.fx .g-622{overflow:hidden}
+.fx-par{will-change:transform}
+
+/* наклон карточек и блик */
+.fx-tilt{position:relative;transform-style:preserve-3d;transition:transform .6s cubic-bezier(.2,.75,0,1)}
+.fx-tilt.fx-hot{transition:transform .12s linear}
+.fx-glare{position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity .4s;border-radius:inherit;
+  background:radial-gradient(420px circle at var(--gx,50%) var(--gy,50%),rgba(255,255,255,.55),transparent 60%);mix-blend-mode:soft-light}
+.fx-tilt.fx-hot .fx-glare{opacity:1}
+
+/* магнитные кнопки */
+.fx-mag{transition:transform .5s cubic-bezier(.2,.75,0,1)}
+.fx-mag.fx-hot{transition:transform .15s linear}
